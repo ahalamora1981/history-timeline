@@ -29,6 +29,18 @@ export default function Study({ study, focusItemId, onStudyChange, onMistakes, m
   const listRef = useRef<HTMLDivElement>(null);
 
   const chapter = chapterById.get(chapterId)!;
+  const chapListRef = useRef<HTMLOListElement>(null);
+
+  // 移动端目录是横向滚动条，切换章节后把当前项滚到中间
+  useEffect(() => {
+    const list = chapListRef.current;
+    if (!list || list.scrollWidth <= list.clientWidth) return;
+    const el = list.querySelector<HTMLElement>(`[data-chap="${chapterId}"]`);
+    if (!el) return;
+    // 只滚目录容器自己的横向位置，不要用 scrollIntoView（会顺带滚动整页）
+    const left = el.offsetLeft - (list.clientWidth - el.clientWidth) / 2;
+    list.scrollTo({ left: Math.max(0, left), behavior: 'smooth' });
+  }, [chapterId]);
   const items = chapterItems(chapterId);
 
   useEffect(() => {
@@ -87,12 +99,12 @@ export default function Study({ study, focusItemId, onStudyChange, onMistakes, m
           <span>章节目录</span>
           <span>{chapterCounts.length} 节</span>
         </div>
-        <ol>
+        <ol ref={chapListRef}>
           {chapterCounts.map((c) => {
             const cls = [];
             if (c.id === chapterId && !searching) cls.push('on');
             return (
-              <li key={c.id} className={cls.join(' ')} onClick={() => switchChapter(c.id)}>
+              <li key={c.id} data-chap={c.id} className={cls.join(' ')} onClick={() => switchChapter(c.id)}>
                 <b>{c.id.slice(1)}</b>
                 <span>{c.title}</span>
                 <i>{c.count}</i>
@@ -104,10 +116,10 @@ export default function Study({ study, focusItemId, onStudyChange, onMistakes, m
 
       <div className="read" ref={listRef}>
         <div className="chapter-head">
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', gap: 10 }}>
+          <div className="ch-meta">
             <div className="eyebrow">{searching ? '搜索结果' : `第 ${chapterId.slice(1)} 章 · ${chapter.period}`}</div>
             {!searching && (
-              <div className="eyebrow" style={{ letterSpacing: '0.08em' }}>
+              <div className="eyebrow meta-nums">
                 本章 {items.length} 条 · ★ {starCount} · ✓ {checkCount}
               </div>
             )}

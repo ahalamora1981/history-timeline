@@ -249,7 +249,9 @@ input, select { font: inherit; }
 .mark.half { background: linear-gradient(var(--green) 50%, var(--red) 50%); }
 
 /* ---------- 学习页 ---------- */
-.study { display: grid; grid-template-columns: 250px 1fr; gap: 40px; padding-top: 30px; align-items: start; }
+.study { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 40px; padding-top: 30px; align-items: start; }
+.ch-meta { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.meta-nums { letter-spacing: 0.08em; }
 .chap { position: sticky; top: 80px; }
 .chap-head { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px; font-family: var(--mono); font-size: 11px; letter-spacing: 0.16em; color: var(--muted); }
 .chap ol { list-style: none; }
@@ -384,14 +386,56 @@ td .sub { display: block; font-family: var(--mono); font-size: 11px; color: var(
   .nav { grid-template-columns: repeat(13, 1fr); }
   .match { grid-template-columns: 1fr 48px 1fr; }
   .setting { gap: 24px; }
-  .study { grid-template-columns: 1fr; gap: 22px; }
-  .chap { position: static; }
-  .chap ol { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 6px; }
-  .chap li { flex: none; font-size: 13px; padding: 6px 10px; white-space: nowrap; }
+  /* ---------- 学习页 ---------- */
+  .study { grid-template-columns: minmax(0, 1fr); gap: 16px; padding-top: 14px; }
+  .chap { position: static; margin: 0 -16px; }
+  .chap-head { padding: 0 16px; margin-bottom: 6px; }
+  .chap ol {
+    display: flex; gap: 6px; overflow-x: auto; overscroll-behavior-x: contain;
+    padding: 3px 16px 9px; scroll-snap-type: x proximity; -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .chap ol::-webkit-scrollbar { display: none; }
+  .chap li { flex: none; font-size: 13px; padding: 7px 12px; white-space: nowrap; scroll-snap-align: center; background: var(--card); border-color: var(--line); }
+  .chap li b { width: auto; }
+  .chap li.on { border-color: #d9ceb5; box-shadow: 0 2px 8px rgba(80, 70, 50, 0.06); }
   .chap li i { display: none; }
+
+  .ch-meta { flex-direction: column; align-items: flex-start; gap: 4px; }
+  .chapter-head h2 { font-size: 21px; line-height: 1.35; }
+  .intro { margin-top: 10px; font-size: 13.5px; line-height: 1.72; padding-left: 11px; }
+
+  .tools { margin: 16px 0 18px; gap: 8px; }
+  .tools .search { flex: 1 1 100%; min-width: 0; padding: 10px 12px; }
+  .tools .chips { flex: 1 1 100%; }
+  .tools .chips button { flex: 1; padding: 8px 0; }
+
+  .timeline { padding-left: 16px; }
+  .timeline::before { left: 0; }
+  .titem { margin-bottom: 8px; }
+  .titem::before { left: -16px; top: 18px; width: 7px; height: 7px; }
+  .tcard { padding: 12px 14px; }
+  .tcard .tm { font-size: 13px; padding: 1px 7px; }
+  .tcard .ev { margin-top: 7px; font-size: 15px; line-height: 1.55; }
+
+  .study-foot { gap: 8px; padding-top: 18px; }
+  .study-foot > button { flex: 1; }
+  .study-foot > div { flex: 1 1 100%; margin-left: 0 !important; }
+  .study-foot > div > button { flex: 1; }
+
+  /* 自测弹层 */
+  .selftest { padding: 20px 18px 16px; max-height: 92vh; }
+  .selftest .st-stem { font-size: 17px; margin-top: 12px; }
+  .selftest .opts { gap: 8px; margin-top: 12px; }
+  .selftest .modal-foot { flex-wrap: wrap; }
+  .selftest .modal-foot .btn { flex: 1; }
   .sum { grid-template-columns: repeat(2, 1fr); gap: 18px 0; }
-  .topnav { gap: 16px; }
-  .topnav .tabs { gap: 16px; }
+  .topnav { margin: 0 -16px; padding: 0 16px; gap: 12px; height: 52px; }
+  .topnav .brand { font-size: 15px; }
+  .topnav .tabs { gap: 14px; }
+  .topnav .tabs button { font-size: 13.5px; }
+  .topnav .who { margin-left: 8px; gap: 8px; font-size: 12.5px; }
+  .topnav .who button { font-size: 12.5px; }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .table-scroll { overflow-x: auto; }
   .mrow { flex-wrap: wrap; gap: 8px; }
