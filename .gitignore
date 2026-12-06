@@ -6,5 +6,8 @@ dist-server/
 .DS_Store
 tmp_*.png
 
+# 会话 token 不进版本库（每次登录都会变，且等价于密码）
+server/data/sessions.json
+
 # 注意：server/data/ 里的用户数据是有意提交的（题库 + 演示账号），
 # 仓库因此必须保持 private。
