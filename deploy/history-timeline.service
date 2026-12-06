@@ -10,7 +10,8 @@ Group=www-data
 WorkingDirectory=/var/www/history-timeline
 Environment=NODE_ENV=production
 EnvironmentFile=/etc/history-timeline.env
-ExecStart=/usr/bin/npx tsx server/src/index.ts
+# 直接用本地 node_modules 里的 tsx，避免 npx 在 www-data 下联网/缓存出问题
+ExecStart=/var/www/history-timeline/node_modules/.bin/tsx server/src/index.ts
 Restart=always
 RestartSec=3
 # 只允许写数据目录

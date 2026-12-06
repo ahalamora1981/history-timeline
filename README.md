@@ -46,6 +46,16 @@ sessions.json       会话
 写入用「临时文件 → fsync → rename」保证原子性，每个文件一把进程内锁。
 **只能单实例运行**（文件锁是进程内的）。
 
+## 部署到服务器
+
+```bash
+git clone git@github.com:ahalamora1981/history-timeline.git   # 私有仓库，需 deploy key 或 PAT
+cd history-timeline
+pnpm install --prod=false && pnpm build
+```
+
+完整步骤（Node/pnpm、deploy key、数据目录、systemd、nginx、验证、发版、备份）见 `deploy/README.md`。
+
 ## 文档
 
 - `SPEC.md` — 完整设计规格
