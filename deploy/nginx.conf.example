@@ -1,0 +1,37 @@
+# /etc/nginx/conf.d/history-timeline.conf
+# 假设整站已由其他 server 块处理 TLS，这里只列出本项目需要的两个 location。
+
+server {
+    listen 443 ssl http2;
+    server_name www.xxxx.com.cn;
+
+    # ssl_certificate     /etc/letsencrypt/live/www.xxxx.com.cn/fullchain.pem;
+    # ssl_certificate_key /etc/letsencrypt/live/www.xxxx.com.cn/privkey.pem;
+
+    # ---------- 静态前端 ----------
+    location /history-timeline/ {
+        alias /var/www/history-timeline/dist/;
+        # SPA 回退：刷新任意页面都回到 index.html
+        try_files $uri $uri/ /history-timeline/index.html;
+        index index.html;
+    }
+
+    # 带 hash 的静态资源长缓存
+    location /history-timeline/assets/ {
+        alias /var/www/history-timeline/dist/assets/;
+        expires 30d;
+        add_header Cache-Control "public, immutable";
+    }
+
+    # ---------- API ----------
+    # 注意：proxy_pass 末尾的 /api/ 会把 /history-timeline/api/xxx 改写成 /api/xxx
+    location /history-timeline/api/ {
+        proxy_pass http://127.0.0.1:8787/api/;
+        proxy_http_version 1.1;
+        proxy_set_header Host              $host;
+        proxy_set_header X-Real-IP         $remote_addr;
+        proxy_set_header X-Forwarded-For   $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Proto $scheme;
+        proxy_read_timeout 30s;
+    }
+}

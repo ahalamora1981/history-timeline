@@ -1,0 +1,22 @@
+# /etc/systemd/system/history-timeline.service
+[Unit]
+Description=History Timeline quiz API
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/history-timeline
+Environment=NODE_ENV=production
+EnvironmentFile=/etc/history-timeline.env
+ExecStart=/usr/bin/npx tsx server/src/index.ts
+Restart=always
+RestartSec=3
+# 只允许写数据目录
+ReadWritePaths=/var/lib/history-timeline
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,2194 @@
+{
+  "meta": {
+    "source": "images/IMG_20261206_1031~1033*.jpg（高中历史合格考时间类知识点）",
+    "extractedAt": "见文件生成时间",
+    "note": "start/end 为 [年, 月, 日] 或 [年, 月] 或 [年]；公元前用负数表示。precision 描述时间精度。",
+    "blocks": 2,
+    "markLegend": {
+      "★": "星号 —— 重要程度：高（原图红色五角星，部分为快速手绘的星形带斜线）",
+      "✓": "打勾 —— 重要程度：中（原图红色对勾）",
+      "": "无标记 —— 重要程度：低"
+    },
+    "markStats": {
+      "high": 41,
+      "medium": 30,
+      "low": 68
+    },
+    "levels": {
+      "high": "★ 高",
+      "medium": "✓ 中",
+      "low": "无标记 低"
+    },
+    "total": 139
+  },
+  "blocks": [
+    {
+      "id": "modern",
+      "name": "中国近现代史大事年表",
+      "groups": [
+        {
+          "id": "jindai",
+          "name": "中国近代史大事年表",
+          "items": [
+            {
+              "id": "J001",
+              "time": "1840年",
+              "title": "鸦片战争爆发",
+              "precision": "year",
+              "start": [
+                1840
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J002",
+              "time": "1842年",
+              "title": "中英《南京条约》签订",
+              "precision": "year",
+              "start": [
+                1842
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J003",
+              "time": "1843年",
+              "title": "中英《虎门条约》签订",
+              "precision": "year",
+              "start": [
+                1843
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J004",
+              "time": "1844年",
+              "title": "中美《望厦条约》、中法《黄埔条约》签订",
+              "precision": "year",
+              "start": [
+                1844
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J005",
+              "time": "1851年",
+              "title": "金田起义，建号太平天国",
+              "precision": "year",
+              "start": [
+                1851
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J006",
+              "time": "1856—1860年",
+              "title": "第二次鸦片战争",
+              "precision": "range",
+              "start": [
+                1856
+              ],
+              "end": [
+                1860
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J007",
+              "time": "1858年",
+              "title": "中俄《瑷珲条约》签订，中英、中法《天津条约》签订",
+              "precision": "year",
+              "start": [
+                1858
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J008",
+              "time": "1860年",
+              "title": "中英、中法《北京条约》签订，中俄《北京条约》签订",
+              "precision": "year",
+              "start": [
+                1860
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J009",
+              "time": "1864年",
+              "title": "天京陷落，太平天国运动失败",
+              "precision": "year",
+              "start": [
+                1864
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J010",
+              "time": "19世纪60—90年代",
+              "title": "洋务运动",
+              "precision": "decade-range",
+              "start": [
+                1860
+              ],
+              "end": [
+                1890
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J011",
+              "time": "1883—1885年",
+              "title": "中法战争",
+              "precision": "range",
+              "start": [
+                1883
+              ],
+              "end": [
+                1885
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J012",
+              "time": "1894—1895年",
+              "title": "甲午中日战争",
+              "precision": "range",
+              "start": [
+                1894
+              ],
+              "end": [
+                1895
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J013",
+              "time": "1895年",
+              "title": "中日《马关条约》签订",
+              "precision": "year",
+              "start": [
+                1895
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J014",
+              "time": "1895年5—10月",
+              "title": "台湾义勇军和刘永福黑旗军武装反抗日本占据台湾",
+              "precision": "ym-range",
+              "start": [
+                1895,
+                5
+              ],
+              "end": [
+                1895,
+                10
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J015",
+              "time": "1895年11月",
+              "title": "“三国干涉还辽”",
+              "precision": "month",
+              "start": [
+                1895,
+                11
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J016",
+              "time": "1898年",
+              "title": "戊戌变法运动",
+              "precision": "year",
+              "start": [
+                1898
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J017",
+              "time": "1900年",
+              "title": "义和团运动达到高潮；八国联军侵华",
+              "precision": "year",
+              "start": [
+                1900
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J018",
+              "time": "1901年",
+              "title": "《辛丑条约》签订",
+              "precision": "year",
+              "start": [
+                1901
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J019",
+              "time": "1905年",
+              "title": "中国同盟会成立",
+              "precision": "year",
+              "start": [
+                1905
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J020",
+              "time": "1906年",
+              "title": "清政府预备立宪",
+              "precision": "year",
+              "start": [
+                1906
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J021",
+              "time": "1911年10月10日",
+              "title": "武昌起义，辛亥革命爆发",
+              "precision": "day",
+              "start": [
+                1911,
+                10,
+                10
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J022",
+              "time": "1912年1月1日",
+              "title": "中华民国临时政府在南京成立，孙中山就任中华民国临时大总统",
+              "precision": "day",
+              "start": [
+                1912,
+                1,
+                1
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J023",
+              "time": "1912年2月12日",
+              "title": "清帝退位",
+              "precision": "day",
+              "start": [
+                1912,
+                2,
+                12
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J024",
+              "time": "1912年3月11日",
+              "title": "《中华民国临时约法》颁布",
+              "precision": "day",
+              "start": [
+                1912,
+                3,
+                11
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J025",
+              "time": "1915年9月",
+              "title": "陈独秀创办《青年杂志》，新文化运动开始",
+              "precision": "month",
+              "start": [
+                1915,
+                9
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J026",
+              "time": "1915年12月",
+              "title": "袁世凯复辟帝制，次年失败",
+              "precision": "month",
+              "start": [
+                1915,
+                12
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J027",
+              "time": "1917年6月",
+              "title": "张勋复辟",
+              "precision": "month",
+              "start": [
+                1917,
+                6
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J028",
+              "time": "1917年8月",
+              "title": "护法运动开始",
+              "precision": "month",
+              "start": [
+                1917,
+                8
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J029",
+              "time": "1917年8月14日",
+              "title": "中国加入第一次世界大战协约国方面",
+              "precision": "day",
+              "start": [
+                1917,
+                8,
+                14
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J030",
+              "time": "1919年5月4日",
+              "title": "五四运动爆发",
+              "precision": "day",
+              "start": [
+                1919,
+                5,
+                4
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J031",
+              "time": "1921年7月23日",
+              "title": "中国共产党第一次全国代表大会召开，中国共产党成立",
+              "precision": "day",
+              "start": [
+                1921,
+                7,
+                23
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J032",
+              "time": "1924年1月",
+              "title": "中国国民党第一次全国代表大会召开，第一次国共合作正式形成",
+              "precision": "month",
+              "start": [
+                1924,
+                1
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J033",
+              "time": "1926年",
+              "title": "国共两党合作北伐，国民革命取得重大进展",
+              "precision": "year",
+              "start": [
+                1926
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J034",
+              "time": "1927年4月12日",
+              "title": "蒋介石发动四一二反革命政变",
+              "precision": "day",
+              "start": [
+                1927,
+                4,
+                12
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J035",
+              "time": "1927年7月15日",
+              "title": "汪精卫“分共”，国民革命失败",
+              "precision": "day",
+              "start": [
+                1927,
+                7,
+                15
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J036",
+              "time": "1927年秋",
+              "title": "宁汉合流，国民党专制统治确立",
+              "precision": "season",
+              "start": [
+                1927,
+                9
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J037",
+              "time": "1927年8月1日",
+              "title": "南昌起义爆发",
+              "precision": "day",
+              "start": [
+                1927,
+                8,
+                1
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J038",
+              "time": "1927年8月7日",
+              "title": "八七会议召开",
+              "precision": "day",
+              "start": [
+                1927,
+                8,
+                7
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J039",
+              "time": "1927年9月",
+              "title": "湘赣边秋收起义爆发",
+              "precision": "month",
+              "start": [
+                1927,
+                9
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J040",
+              "time": "1927年10月",
+              "title": "毛泽东在井冈山创建革命根据地",
+              "precision": "month",
+              "start": [
+                1927,
+                10
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J041",
+              "time": "1928年4月",
+              "title": "毛泽东、朱德在井冈山会师",
+              "precision": "month",
+              "start": [
+                1928,
+                4
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J042",
+              "time": "1928年12月",
+              "title": "张学良改旗易帜，国民政府在形式上基本统一全国",
+              "precision": "month",
+              "start": [
+                1928,
+                12
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J043",
+              "time": "1929年12月",
+              "title": "古田会议召开",
+              "precision": "month",
+              "start": [
+                1929,
+                12
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J044",
+              "time": "1930年10月",
+              "title": "蒋介石向革命根据地发动“围剿”",
+              "precision": "month",
+              "start": [
+                1930,
+                10
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J045",
+              "time": "1931年9月18日",
+              "title": "九一八事变爆发，中国局部抗战开始",
+              "precision": "day",
+              "start": [
+                1931,
+                9,
+                18
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J046",
+              "time": "1931年11月",
+              "title": "中华苏维埃共和国临时中央政府成立",
+              "precision": "month",
+              "start": [
+                1931,
+                11
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J047",
+              "time": "1932年1月28日",
+              "title": "一·二八事变爆发",
+              "precision": "day",
+              "start": [
+                1932,
+                1,
+                28
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J048",
+              "time": "1932年3月",
+              "title": "伪满洲国成立",
+              "precision": "month",
+              "start": [
+                1932,
+                3
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J049",
+              "time": "1934年10月",
+              "title": "中央红军被迫战略转移，开始长征",
+              "precision": "month",
+              "start": [
+                1934,
+                10
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J050",
+              "time": "1935年1月",
+              "title": "遵义会议召开",
+              "precision": "month",
+              "start": [
+                1935,
+                1
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J051",
+              "time": "1935年10月",
+              "title": "中国工农红军第一方面军到达陕北",
+              "precision": "month",
+              "start": [
+                1935,
+                10
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J052",
+              "time": "1935年12月9日",
+              "title": "一二·九运动爆发",
+              "precision": "day",
+              "start": [
+                1935,
+                12,
+                9
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J053",
+              "time": "1936年10月",
+              "title": "红军三大主力在甘肃会宁会师，长征结束",
+              "precision": "month",
+              "start": [
+                1936,
+                10
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J054",
+              "time": "1936年12月12日",
+              "title": "西安事变",
+              "precision": "day",
+              "start": [
+                1936,
+                12,
+                12
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J055",
+              "time": "1937年7月7日",
+              "title": "卢沟桥事变，中国全面抗战开始",
+              "precision": "day",
+              "start": [
+                1937,
+                7,
+                7
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J056",
+              "time": "1937年8月13日",
+              "title": "八一三事变，淞沪会战开始",
+              "precision": "day",
+              "start": [
+                1937,
+                8,
+                13
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J057",
+              "time": "1937年8月22日",
+              "title": "洛川会议召开",
+              "precision": "day",
+              "start": [
+                1937,
+                8,
+                22
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J058",
+              "time": "1937年9月",
+              "title": "国共第二次合作实现，平型关大捷，忻口会战",
+              "precision": "month",
+              "start": [
+                1937,
+                9
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J059",
+              "time": "1937年12月",
+              "title": "南京大屠杀",
+              "precision": "month",
+              "start": [
+                1937,
+                12
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J060",
+              "time": "1938年1—5月",
+              "title": "徐州会战，台儿庄大捷",
+              "precision": "ym-range",
+              "start": [
+                1938,
+                1
+              ],
+              "end": [
+                1938,
+                5
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J061",
+              "time": "1938年5月",
+              "title": "毛泽东发表《论持久战》",
+              "precision": "month",
+              "start": [
+                1938,
+                5
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J062",
+              "time": "1938年6—10月",
+              "title": "武汉会战",
+              "precision": "ym-range",
+              "start": [
+                1938,
+                6
+              ],
+              "end": [
+                1938,
+                10
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J063",
+              "time": "1940年3月",
+              "title": "汪精卫在南京成立伪国民政府",
+              "precision": "month",
+              "start": [
+                1940,
+                3
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J064",
+              "time": "1940年8月",
+              "title": "百团大战开始",
+              "precision": "month",
+              "start": [
+                1940,
+                8
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J065",
+              "time": "1941年1月",
+              "title": "皖南事变",
+              "precision": "month",
+              "start": [
+                1941,
+                1
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J066",
+              "time": "1941年12月",
+              "title": "第三次长沙会战开始",
+              "precision": "month",
+              "start": [
+                1941,
+                12
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J067",
+              "time": "1942年1月",
+              "title": "世界反法西斯统一战线正式形成",
+              "precision": "month",
+              "start": [
+                1942,
+                1
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J068",
+              "time": "1945年4—6月",
+              "title": "中国共产党第七次全国代表大会召开，确立毛泽东思想为党的指导思想",
+              "precision": "ym-range",
+              "start": [
+                1945,
+                4
+              ],
+              "end": [
+                1945,
+                6
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J069",
+              "time": "1945年8月15日",
+              "title": "日本无条件投降",
+              "precision": "day",
+              "start": [
+                1945,
+                8,
+                15
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J070",
+              "time": "1945年8月底",
+              "title": "重庆谈判开始",
+              "precision": "month",
+              "start": [
+                1945,
+                8
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J071",
+              "time": "1945年9月2日",
+              "title": "日本投降签字仪式举行，中国14年抗日战争和世界反法西斯战争胜利结束",
+              "precision": "day",
+              "start": [
+                1945,
+                9,
+                2
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J072",
+              "time": "1945年10月10日",
+              "title": "“双十协定”签订",
+              "precision": "day",
+              "start": [
+                1945,
+                10,
+                10
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J073",
+              "time": "1945年10月25日",
+              "title": "台湾光复",
+              "precision": "day",
+              "start": [
+                1945,
+                10,
+                25
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J074",
+              "time": "1946年6月",
+              "title": "国民党发动全面内战，人民解放战争开始",
+              "precision": "month",
+              "start": [
+                1946,
+                6
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "J075",
+              "time": "1947年",
+              "title": "《中国土地法大纲》颁布",
+              "precision": "year",
+              "start": [
+                1947
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J076",
+              "time": "1948年9—11月",
+              "title": "辽沈战役，东北全境解放",
+              "precision": "ym-range",
+              "start": [
+                1948,
+                9
+              ],
+              "end": [
+                1948,
+                11
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J077",
+              "time": "1948年11月—1949年1月",
+              "title": "淮海战役，平津战役",
+              "precision": "ym-range",
+              "start": [
+                1948,
+                11
+              ],
+              "end": [
+                1949,
+                1
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J078",
+              "time": "1949年3月",
+              "title": "中共七届二中全会召开",
+              "precision": "month",
+              "start": [
+                1949,
+                3
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "J079",
+              "time": "1949年4月21日",
+              "title": "渡江战役开始",
+              "precision": "day",
+              "start": [
+                1949,
+                4,
+                21
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J080",
+              "time": "1949年4月23日",
+              "title": "人民解放军解放南京，国民党在大陆统治覆灭，中华民国时期结束",
+              "precision": "day",
+              "start": [
+                1949,
+                4,
+                23
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "J081",
+              "time": "1949年9月",
+              "title": "中国人民政治协商会议第一届全体会议召开，通过《中国人民政治协商会议共同纲领》",
+              "precision": "month",
+              "start": [
+                1949,
+                9
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            }
+          ]
+        },
+        {
+          "id": "xiandai",
+          "name": "中国现代史大事年表",
+          "items": [
+            {
+              "id": "X001",
+              "time": "1949年10月1日",
+              "title": "中华人民共和国成立",
+              "precision": "day",
+              "start": [
+                1949,
+                10,
+                1
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X002",
+              "time": "1950年4月",
+              "title": "《中华人民共和国婚姻法》颁布",
+              "precision": "month",
+              "start": [
+                1950,
+                4
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X003",
+              "time": "1950年6月",
+              "title": "《中华人民共和国土地改革法》颁布",
+              "precision": "month",
+              "start": [
+                1950,
+                6
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X004",
+              "time": "1950年10月",
+              "title": "中国人民志愿军赴朝作战",
+              "precision": "month",
+              "start": [
+                1950,
+                10
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X005",
+              "time": "1953年",
+              "title": "第一个五年计划开始实施",
+              "precision": "year",
+              "start": [
+                1953
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X006",
+              "time": "1953年7月",
+              "title": "《朝鲜停战协定》签署，中国取得抗美援朝战争的胜利",
+              "precision": "month",
+              "start": [
+                1953,
+                7
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X007",
+              "time": "1953年12月",
+              "title": "中国首次提出和平共处五项原则",
+              "precision": "month",
+              "start": [
+                1953,
+                12
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "X008",
+              "time": "1954年4月",
+              "title": "中国参加日内瓦会议",
+              "precision": "month",
+              "start": [
+                1954,
+                4
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X009",
+              "time": "1954年9月",
+              "title": "第一届全国人民代表大会召开，通过《中华人民共和国宪法》",
+              "precision": "month",
+              "start": [
+                1954,
+                9
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X010",
+              "time": "1955年4月",
+              "title": "中国参加万隆会议",
+              "precision": "month",
+              "start": [
+                1955,
+                4
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X011",
+              "time": "1956年9月",
+              "title": "中国共产党第八次全国代表大会召开",
+              "precision": "month",
+              "start": [
+                1956,
+                9
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "X012",
+              "time": "1956年底",
+              "title": "基本完成对农业、手工业和资本主义工商业的社会主义改造",
+              "precision": "year-end",
+              "start": [
+                1956,
+                12
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X013",
+              "time": "1958年",
+              "title": "“大跃进”和人民公社化运动开始",
+              "precision": "year",
+              "start": [
+                1958
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X014",
+              "time": "1964年10月16日",
+              "title": "第一颗原子弹爆炸成功",
+              "precision": "day",
+              "start": [
+                1964,
+                10,
+                16
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X015",
+              "time": "1964年12月",
+              "title": "三届全国人大一次会议召开，会上提出建设“四个现代化”的伟大目标",
+              "precision": "month",
+              "start": [
+                1964,
+                12
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X016",
+              "time": "1966—1976年",
+              "title": "“文化大革命”",
+              "precision": "range",
+              "start": [
+                1966
+              ],
+              "end": [
+                1976
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "X017",
+              "time": "1970年4月24日",
+              "title": "第一颗人造地球卫星发射成功",
+              "precision": "day",
+              "start": [
+                1970,
+                4,
+                24
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X018",
+              "time": "1971年",
+              "title": "中华人民共和国恢复在联合国的一切合法权利",
+              "precision": "year",
+              "start": [
+                1971
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X019",
+              "time": "1972年",
+              "title": "中美关系开始走向正常化，中日正式建交",
+              "precision": "year",
+              "start": [
+                1972
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X020",
+              "time": "1978年12月",
+              "title": "中共十一届三中全会召开",
+              "precision": "month",
+              "start": [
+                1978,
+                12
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X021",
+              "time": "1979年",
+              "title": "中美正式建交",
+              "precision": "year",
+              "start": [
+                1979
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X022",
+              "time": "1980年",
+              "title": "设立深圳、珠海、汕头、厦门经济特区",
+              "precision": "year",
+              "start": [
+                1980
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "X023",
+              "time": "1982年9月",
+              "title": "中国共产党第十二次全国代表大会召开，邓小平提出“建设有中国特色的社会主义”重大命题",
+              "precision": "month",
+              "start": [
+                1982,
+                9
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X024",
+              "time": "1982年12月",
+              "title": "五届全国人大五次会议通过新修改的《中华人民共和国宪法》",
+              "precision": "month",
+              "start": [
+                1982,
+                12
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X025",
+              "time": "1984年",
+              "title": "开放14个沿海港口城市",
+              "precision": "year",
+              "start": [
+                1984
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X026",
+              "time": "1987年10月",
+              "title": "中国共产党第十三次全国代表大会召开，确立了“一个中心，两个基本点”的基本路线",
+              "precision": "month",
+              "start": [
+                1987,
+                10
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X027",
+              "time": "1989年6月",
+              "title": "中共十三届四中全会召开，江泽民当选为中共中央总书记",
+              "precision": "month",
+              "start": [
+                1989,
+                6
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X028",
+              "time": "1992年10月",
+              "title": "中国共产党第十四次全国代表大会召开",
+              "precision": "month",
+              "start": [
+                1992,
+                10
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X029",
+              "time": "1992年11月",
+              "title": "“九二共识”",
+              "precision": "month",
+              "start": [
+                1992,
+                11
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X030",
+              "time": "1993年",
+              "title": "汪辜会谈",
+              "precision": "year",
+              "start": [
+                1993
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X031",
+              "time": "1997年7月1日",
+              "title": "中国对香港恢复行使主权，中华人民共和国香港特别行政区正式成立",
+              "precision": "day",
+              "start": [
+                1997,
+                7,
+                1
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X032",
+              "time": "1997年9月",
+              "title": "中国共产党第十五次全国代表大会召开，邓小平理论被确立为党的指导思想",
+              "precision": "month",
+              "start": [
+                1997,
+                9
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X033",
+              "time": "1999年12月20日",
+              "title": "中国对澳门恢复行使主权，中华人民共和国澳门特别行政区正式成立",
+              "precision": "day",
+              "start": [
+                1999,
+                12,
+                20
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "X034",
+              "time": "2001年12月",
+              "title": "中国正式加入世界贸易组织",
+              "precision": "month",
+              "start": [
+                2001,
+                12
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dynasty",
+      "name": "中国古代朝代表",
+      "groups": [
+        {
+          "id": "dynasty",
+          "name": "中国古代朝代表",
+          "items": [
+            {
+              "id": "D001",
+              "time": "约公元前2070—约公元前1600年",
+              "title": "夏",
+              "precision": "approx",
+              "start": [
+                -2070
+              ],
+              "end": [
+                -1600
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D002",
+              "time": "约公元前1600—公元前1046年",
+              "title": "商",
+              "precision": "approx",
+              "start": [
+                -1600
+              ],
+              "end": [
+                -1046
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D003",
+              "time": "公元前1046—公元前771年",
+              "title": "西周",
+              "precision": "range",
+              "start": [
+                -1046
+              ],
+              "end": [
+                -771
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D004",
+              "time": "公元前770—公元前476年",
+              "title": "东周·春秋",
+              "precision": "range",
+              "start": [
+                -770
+              ],
+              "end": [
+                -476
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D005",
+              "time": "公元前475—公元前221年",
+              "title": "东周·战国",
+              "precision": "range",
+              "start": [
+                -475
+              ],
+              "end": [
+                -221
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D006",
+              "time": "公元前221—公元前207年",
+              "title": "秦",
+              "precision": "range",
+              "start": [
+                -221
+              ],
+              "end": [
+                -207
+              ],
+              "level": "none",
+              "mark": "",
+              "note": "原图在此行日期处画了一个黑色圆圈（圈注重点）",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D007",
+              "time": "公元前202—公元9年",
+              "title": "西汉",
+              "precision": "range",
+              "start": [
+                -202
+              ],
+              "end": [
+                9
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D008",
+              "time": "25—220年",
+              "title": "东汉",
+              "precision": "range",
+              "start": [
+                25
+              ],
+              "end": [
+                220
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D009",
+              "time": "220—280年",
+              "title": "三国",
+              "precision": "range",
+              "start": [
+                220
+              ],
+              "end": [
+                280
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D010",
+              "time": "266—316年",
+              "title": "西晋",
+              "precision": "range",
+              "start": [
+                266
+              ],
+              "end": [
+                316
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D011",
+              "time": "317—420年",
+              "title": "东晋",
+              "precision": "range",
+              "start": [
+                317
+              ],
+              "end": [
+                420
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D012",
+              "time": "420—589年",
+              "title": "南朝",
+              "precision": "range",
+              "start": [
+                420
+              ],
+              "end": [
+                589
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D013",
+              "time": "439—581年",
+              "title": "北朝",
+              "precision": "range",
+              "start": [
+                439
+              ],
+              "end": [
+                581
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D014",
+              "time": "581—618年",
+              "title": "隋",
+              "precision": "range",
+              "start": [
+                581
+              ],
+              "end": [
+                618
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D015",
+              "time": "618—907年",
+              "title": "唐",
+              "precision": "range",
+              "start": [
+                618
+              ],
+              "end": [
+                907
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D016",
+              "time": "907—960年",
+              "title": "五代",
+              "precision": "range",
+              "start": [
+                907
+              ],
+              "end": [
+                960
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D017",
+              "time": "916—1125年",
+              "title": "辽",
+              "precision": "range",
+              "start": [
+                916
+              ],
+              "end": [
+                1125
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D018",
+              "time": "960—1127年",
+              "title": "北宋",
+              "precision": "range",
+              "start": [
+                960
+              ],
+              "end": [
+                1127
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D019",
+              "time": "1038—1227年",
+              "title": "西夏",
+              "precision": "range",
+              "start": [
+                1038
+              ],
+              "end": [
+                1227
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D020",
+              "time": "1115—1234年",
+              "title": "金",
+              "precision": "range",
+              "start": [
+                1115
+              ],
+              "end": [
+                1234
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D021",
+              "time": "1127—1276年",
+              "title": "南宋",
+              "precision": "range",
+              "start": [
+                1127
+              ],
+              "end": [
+                1276
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D022",
+              "time": "1271—1368年",
+              "title": "元",
+              "precision": "range",
+              "start": [
+                1271
+              ],
+              "end": [
+                1368
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D023",
+              "time": "1368—1644年",
+              "title": "明",
+              "precision": "range",
+              "start": [
+                1368
+              ],
+              "end": [
+                1644
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "D024",
+              "time": "1644—1911年",
+              "title": "清",
+              "precision": "range",
+              "start": [
+                1644
+              ],
+              "end": [
+                1911
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

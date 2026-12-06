@@ -1,0 +1,10 @@
+node_modules/
+dist/
+dist-server/
+.env
+*.log
+.DS_Store
+tmp_*.png
+
+# 注意：server/data/ 里的用户数据是有意提交的（题库 + 演示账号），
+# 仓库因此必须保持 private。

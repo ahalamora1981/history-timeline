@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "users": [
+    {
+      "id": "u_admin",
+      "username": "admin",
+      "role": "admin",
+      "passwordHash": "scrypt$16384$8$1$8z9NASdM4RIsBBWgBJa9Og==$gcKmIUJ4ygniB6N94pwoP2R/Nyt+ur6o/JqLYK/85CV6tIYYmT9sR95o0t0+y5+ns3eFp1/CHPh7h+ZEVqHhZg==",
+      "disabled": false,
+      "createdAt": "2026-12-06T04:44:13.170Z",
+      "lastLoginAt": "2026-12-06T08:07:13.392Z"
+    },
+    {
+      "id": "u_63ceb1d228c2",
+      "username": "tsy",
+      "role": "user",
+      "passwordHash": "scrypt$16384$8$1$7AnCn9UwL18v83VtLLOFiQ==$qGWFEwOJTliy19yZDoVlHI7Yi1+KK7Iiyr7hnf05wZc/WWeesmhOlMfkpYUoz5MqtMrNukPg8eVHbzC0OLzNnA==",
+      "disabled": false,
+      "createdAt": "2026-12-06T04:48:35.150Z",
+      "lastLoginAt": "2026-12-06T04:48:39.728Z"
+    },
+    {
+      "id": "u_c706098bb956",
+      "username": "taojun",
+      "role": "user",
+      "passwordHash": "scrypt$16384$8$1$W2K/7vJN3hijerBsxGeXFg==$JFzG3fQUObgZPmm3h7qOLEQKRZtL5i4jlUNKAI3qQufAGODC55tR85djwt+aS5oS1C8Ne6KURtjtvLkkuiLwkw==",
+      "disabled": false,
+      "createdAt": "2026-12-06T04:49:12.615Z",
+      "lastLoginAt": "2026-12-06T04:49:19.603Z"
+    }
+  ]
+}

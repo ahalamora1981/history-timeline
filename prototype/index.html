@@ -1,0 +1,1098 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>时间线测验 · UI 原型</title>
+<style>
+:root{
+  --paper:#FAF8F3;
+  --card:#FFFDF8;
+  --ink:#1F1F1F;
+  --ink-2:#4A463E;
+  --muted:#8A8578;
+  --line:#E5E0D5;
+  --line-2:#D8D2C4;
+  --red:#B33A3A;
+  --red-soft:#F6EDEB;
+  --green:#3F6B4F;
+  --green-soft:#EDF3EE;
+  --timebg:#F2ECDE;
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","SimSun",serif;
+  --sans:"Noto Sans SC","Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+  --mono:"JetBrains Mono","Cascadia Mono",Consolas,ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{
+  background:var(--paper);
+  color:var(--ink);
+  font-family:var(--sans);
+  font-size:16px;
+  line-height:1.7;
+  -webkit-font-smoothing:antialiased;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(255,255,255,.9), transparent 60%),
+    repeating-linear-gradient(0deg, rgba(160,150,130,.028) 0 1px, transparent 1px 3px);
+}
+.wrap{position:relative;z-index:1;max-width:960px;margin:0 auto;padding:0 28px 96px}
+
+/* ============ 原型切换器 ============ */
+.proto{
+  position:fixed;right:14px;top:50%;transform:translateY(-50%);z-index:99;
+  display:flex;flex-direction:column;gap:6px;
+  background:rgba(255,253,248,.92);backdrop-filter:blur(8px);
+  border:1px solid var(--line);border-radius:12px;padding:8px;
+  box-shadow:0 6px 24px rgba(80,70,50,.10);
+}
+.proto span{font-size:10px;letter-spacing:.14em;color:var(--muted);text-align:center;padding:2px 0 4px;font-family:var(--mono)}
+.proto button{
+  font-family:var(--sans);font-size:12px;color:var(--ink-2);cursor:pointer;
+  background:transparent;border:1px solid transparent;border-radius:7px;padding:6px 10px;text-align:left;
+  transition:.15s;white-space:nowrap;
+}
+.proto button:hover{background:#F3EFE4}
+.proto button.on{background:var(--red);color:#fff;border-color:var(--red)}
+
+/* ============ 通用 ============ */
+.screen{display:none;animation:fade .28s ease}
+.screen.on{display:block}
+@keyframes fade{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+.eyebrow{font-family:var(--mono);font-size:11px;letter-spacing:.28em;color:var(--muted);text-transform:uppercase}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 1px 2px rgba(80,70,50,.035);
+}
+.label{font-size:12px;letter-spacing:.18em;color:var(--muted);font-family:var(--mono);margin-bottom:10px}
+.star{color:var(--red);font-size:.62em;vertical-align:super;margin-left:2px;letter-spacing:0}
+.chk{color:var(--muted);font-size:.62em;vertical-align:super;margin-left:2px;opacity:.7}
+
+/* ============ 开始页 ============ */
+.hero{padding:64px 0 36px}
+.hero h1{font-family:var(--serif);font-size:44px;line-height:1.25;letter-spacing:.02em;font-weight:600}
+.hero h1 em{font-style:normal;color:var(--red)}
+.hero p{margin-top:14px;color:var(--muted);font-size:15px;max-width:520px}
+.hero .rule{width:52px;height:3px;background:var(--red);margin-top:26px;border-radius:2px}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:28px}
+.stat{padding:16px 18px}
+.stat b{display:block;font-family:var(--mono);font-size:26px;font-weight:500;letter-spacing:-.01em}
+.stat i{display:block;font-style:normal;font-size:11px;letter-spacing:.16em;color:var(--muted);margin-top:4px;font-family:var(--mono)}
+.stat:nth-child(2) b{color:var(--red)}
+.stat:nth-child(3) b{color:var(--ink-2)}
+
+.setting{padding:22px 24px;display:flex;gap:40px;flex-wrap:wrap;align-items:flex-start}
+.setting .grp{flex:1;min-width:260px}
+.seg{
+  display:inline-flex;gap:2px;flex-wrap:wrap;padding:4px;border-radius:11px;
+  background:#F2EDE1;border:1px solid #E7E0D0;
+}
+.seg button{
+  font-family:var(--sans);font-size:14px;cursor:pointer;
+  background:transparent;border:1px solid transparent;border-radius:8px;
+  padding:7px 15px;color:var(--muted);transition:.16s;
+  display:inline-flex;align-items:center;gap:6px;
+}
+.seg button:hover{color:var(--ink);background:rgba(255,253,248,.65)}
+.seg button.on{
+  background:#FFFDF8;color:var(--ink);font-weight:500;
+  border-color:#E3DACA;box-shadow:0 1px 2px rgba(80,70,50,.09);
+}
+.seg button.on::before{
+  content:"";width:5px;height:5px;border-radius:50%;background:var(--red);flex:none;
+}
+.seg button small{font-family:var(--mono);font-size:11px;color:var(--muted);font-weight:400}
+.seg button.on small{color:#A08A6B}
+
+.actions{display:flex;gap:12px;align-items:center;margin-top:26px;flex-wrap:wrap}
+.btn{
+  font-family:var(--sans);font-size:16px;cursor:pointer;border-radius:10px;
+  padding:13px 34px;border:1px solid transparent;transition:.18s;letter-spacing:.02em;
+}
+.btn-primary{background:var(--red);color:#fff;box-shadow:0 2px 10px rgba(179,58,58,.18)}
+.btn-primary:hover{background:#9E3030;box-shadow:0 4px 16px rgba(179,58,58,.26)}
+.btn-ghost{background:transparent;border-color:var(--line-2);color:var(--ink-2)}
+.btn-ghost:hover{border-color:var(--ink);color:var(--ink)}
+.btn-sm{font-size:13px;padding:9px 20px;border-radius:8px}
+.footlinks{display:flex;gap:28px;margin-top:40px;padding-top:22px;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}
+.footlinks a{color:var(--muted);text-decoration:none;border-bottom:1px dashed var(--line-2);padding-bottom:2px;cursor:pointer}
+.footlinks a:hover{color:var(--ink)}
+.badge{display:inline-block;min-width:18px;text-align:center;font-family:var(--mono);font-size:10px;background:var(--red);color:#fff;border-radius:9px;padding:1px 5px;margin-left:5px;line-height:1.5}
+
+/* ============ 答题页 ============ */
+.exam-top{
+  position:sticky;top:0;z-index:20;margin:0 -28px;padding:14px 28px;
+  background:rgba(250,248,243,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  display:flex;align-items:center;gap:20px;
+}
+.exam-top .qtxt{font-size:13px;color:var(--muted);white-space:nowrap}
+.exam-top .qtxt b{font-family:var(--mono);color:var(--ink);font-weight:500;font-size:15px}
+.tag{
+  font-size:11px;letter-spacing:.1em;border:1px solid var(--line-2);border-radius:5px;
+  padding:2px 8px;color:var(--ink-2);font-family:var(--mono);white-space:nowrap;
+}
+.pbar{flex:1;height:3px;background:var(--line);border-radius:2px;overflow:hidden;min-width:60px}
+.pbar i{display:block;height:100%;width:68%;background:var(--red);border-radius:2px}
+.timer{font-family:var(--mono);font-size:14px;color:var(--muted);letter-spacing:.06em}
+
+.nav{display:grid;grid-template-columns:repeat(25,1fr);gap:5px;margin:18px 0 30px}
+.nav i{
+  display:flex;align-items:center;justify-content:center;height:26px;border-radius:5px;
+  font-family:var(--mono);font-size:11px;font-style:normal;color:var(--muted);
+  border:1px solid var(--line);cursor:pointer;transition:.12s;
+}
+.nav i.done{background:#EDE6D5;color:#5B564A;border-color:#E0D8C4}
+.nav i.cur{background:var(--red);color:#fff;border-color:var(--red);box-shadow:0 0 0 3px rgba(179,58,58,.13)}
+.nav i:hover{border-color:var(--muted)}
+
+.qhead{font-size:12px;letter-spacing:.2em;color:var(--muted);font-family:var(--mono);margin-bottom:14px}
+.qstem{font-family:var(--serif);font-size:23px;line-height:1.65;letter-spacing:.01em;margin-bottom:6px}
+.qstem .t{
+  font-family:var(--mono);background:var(--timebg);padding:2px 9px;border-radius:5px;
+  font-size:.88em;letter-spacing:0;color:#6B4A2A;box-decoration-break:clone;
+}
+.qhint{font-size:13px;color:var(--muted);margin-bottom:24px}
+
+.opts{display:flex;flex-direction:column;gap:10px;margin-top:26px}
+.opt{
+  display:flex;align-items:center;gap:14px;text-align:left;width:100%;
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:15px 18px;font-family:var(--sans);font-size:17px;color:var(--ink);
+  cursor:pointer;transition:.16s;line-height:1.5;
+}
+.opt:hover{border-color:var(--muted);transform:translateX(2px)}
+.opt .k{
+  flex:0 0 26px;height:26px;display:flex;align-items:center;justify-content:center;
+  border:1px solid var(--line-2);border-radius:50%;font-family:var(--mono);font-size:12px;color:var(--muted);
+  transition:.16s;
+}
+.opt.sel{border-color:var(--red);background:var(--red-soft);box-shadow:0 0 0 3px rgba(179,58,58,.07)}
+.opt.sel .k{background:var(--red);color:#fff;border-color:var(--red)}
+.opt .mono{font-family:var(--mono);font-size:16px}
+
+/* 连连看 */
+.match{position:relative;display:grid;grid-template-columns:1fr 96px 1fr;gap:0;margin-top:24px;align-items:start}
+.match svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2}
+.mcol{display:flex;flex-direction:column;gap:12px;position:relative;z-index:3}
+.mitem{
+  background:var(--card);border:1px solid var(--line);border-radius:10px;
+  padding:14px 16px;font-size:16px;cursor:pointer;transition:.16s;position:relative;
+  line-height:1.45;min-height:56px;display:flex;align-items:center;
+}
+.mitem:hover{border-color:var(--muted)}
+.mitem.sel{border-color:var(--red);background:var(--red-soft);box-shadow:0 0 0 3px rgba(179,58,58,.09);transform:translateY(-1px)}
+.mitem.linked{border-color:#C9BFA6;background:#F7F3E9}
+.mitem .yr{font-family:var(--mono);font-size:16px}
+.mitem .dot{position:absolute;width:7px;height:7px;border-radius:50%;background:var(--line-2)}
+.mleft .dot{right:-4px;top:50%;margin-top:-3.5px}
+.mright .dot{left:-4px;top:50%;margin-top:-3.5px}
+.mitem.linked .dot{background:#6B6355}
+
+/* 排序 */
+.order{display:flex;flex-direction:column;gap:10px;margin-top:24px}
+.oitem{
+  display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:14px 16px;font-size:16px;cursor:grab;
+  touch-action:none;user-select:none;-webkit-user-select:none;
+  transition:border-color .16s,box-shadow .16s;
+  will-change:transform;
+}
+.oitem:hover{border-color:var(--muted)}
+.oitem .idx{
+  flex:0 0 24px;height:24px;display:flex;align-items:center;justify-content:center;
+  background:var(--timebg);border-radius:5px;font-family:var(--mono);font-size:12px;color:#6B4A2A;
+}
+.oitem .txt{flex:1}
+.oitem .mv{display:flex;flex-direction:column;gap:2px}
+.oitem .mv button{
+  width:24px;height:17px;border:1px solid var(--line-2);background:transparent;border-radius:4px;
+  color:var(--muted);font-size:9px;line-height:1;cursor:pointer;padding:0;
+}
+.oitem .mv button:hover{border-color:var(--ink);color:var(--ink)}
+.oitem .grip{color:var(--line-2);letter-spacing:-2px;font-size:14px;cursor:grab}
+.oitem.dragging{
+  border-color:var(--red);border-style:dashed;background:var(--red-soft);
+  box-shadow:0 8px 22px rgba(120,100,70,.16);z-index:10;position:relative;cursor:grabbing;
+}
+.oitem.dragging .grip{color:var(--red)}
+
+/* ============ 结算页 ============ */
+.result-head{display:flex;gap:36px;align-items:center;padding:32px;margin-top:40px;flex-wrap:wrap}
+.score-big{font-family:var(--mono);font-size:74px;line-height:1;color:var(--red);letter-spacing:-.03em}
+.score-big span{font-size:22px;color:var(--muted);letter-spacing:0;margin-left:6px}
+.score-meta{margin-top:10px;font-size:13px;color:var(--muted);font-family:var(--mono);letter-spacing:.05em}
+.brk{flex:1;min-width:300px;display:flex;flex-direction:column;gap:14px}
+.brk-row{display:flex;align-items:center;gap:14px;font-size:14px}
+.brk-row .nm{width:88px;color:var(--ink-2);flex:none}
+.brk-row .bar{flex:1;height:7px;background:#EFEADF;border-radius:4px;overflow:hidden}
+.brk-row .bar i{display:block;height:100%;background:var(--green);border-radius:4px}
+.brk-row .bar i.low{background:var(--red)}
+.brk-row .vl{font-family:var(--mono);font-size:13px;color:var(--muted);width:52px;text-align:right;flex:none}
+
+.rlist{margin-top:28px;display:flex;flex-direction:column;gap:12px}
+.rq{padding:18px 20px;display:flex;gap:16px;align-items:flex-start}
+.rq .no{font-family:var(--mono);font-size:12px;color:var(--muted);padding-top:4px;width:26px;flex:none}
+.rq .body{flex:1}
+.rq .stem{font-family:var(--serif);font-size:17px;line-height:1.6}
+.rq .ans{margin-top:10px;display:flex;gap:22px;flex-wrap:wrap;font-size:13px;font-family:var(--mono)}
+.rq .ans b{font-weight:500}
+.rq .ans .ok{color:var(--green)}
+.rq .ans .bad{color:var(--red);text-decoration:line-through}
+.rq .note{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;color:var(--muted);line-height:1.65}
+.rq .note em{font-style:normal;color:var(--ink-2);font-family:var(--mono)}
+.mark{width:6px;border-radius:3px;align-self:stretch;flex:none}
+.mark.ok{background:var(--green)}
+.mark.bad{background:var(--red)}
+.mark.half{background:linear-gradient(var(--green) 50%,var(--red) 50%)}
+
+/* ============ 顶部导航 ============ */
+.topnav{
+  position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:36px;
+  height:56px;margin:0 -28px 0;padding:0 28px;
+  background:rgba(250,248,243,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.topnav .brand{font-family:var(--serif);font-size:17px;letter-spacing:.04em}
+.topnav .tabs{display:flex;gap:26px;margin-left:auto}
+.topnav .tabs button{
+  font-family:var(--sans);font-size:14px;color:var(--muted);background:none;border:none;
+  cursor:pointer;padding:6px 0;position:relative;transition:.16s;
+}
+.topnav .tabs button:hover{color:var(--ink)}
+.topnav .tabs button.on{color:var(--ink)}
+.topnav .tabs button.on::after{
+  content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--red);border-radius:2px;
+}
+body.exam-mode .topnav{display:none}
+.topnav.off{display:none}
+
+/* ============ 学习页 ============ */
+.study{display:grid;grid-template-columns:250px 1fr;gap:40px;padding-top:34px;align-items:start}
+.chap{position:sticky;top:80px}
+.chap-head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px;
+  font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--muted)}
+.chap ol{list-style:none}
+.chap li{
+  display:flex;align-items:center;gap:10px;padding:8px 10px;border-radius:8px;cursor:pointer;
+  font-size:14px;color:var(--ink-2);transition:.14s;border:1px solid transparent;
+}
+.chap li:hover{background:#F3EFE4}
+.chap li b{font-family:var(--mono);font-size:11px;color:var(--muted);font-weight:400;width:16px}
+.chap li span{flex:1;line-height:1.4}
+.chap li i{font-family:var(--mono);font-size:11px;font-style:normal;color:#B3AB99}
+.chap li.read{color:#A8A18E}
+.chap li.read span{text-decoration:line-through;text-decoration-color:#D8D2C4}
+.chap li.on{background:#F7F3E9;border-color:#E7DFCD;color:var(--ink);font-weight:500}
+.chap li.on b{color:var(--red)}
+
+.chapter-head .eyebrow{margin-bottom:8px}
+.chapter-head h2{font-family:var(--serif);font-size:27px;letter-spacing:.02em;font-weight:600}
+.intro{
+  margin-top:14px;padding-left:13px;border-left:3px solid var(--red);
+  font-family:var(--serif);font-size:14.5px;color:var(--ink-2);line-height:1.75;
+}
+.tools{display:flex;gap:10px;align-items:center;margin:24px 0 26px;flex-wrap:wrap}
+.search{
+  flex:1;min-width:200px;display:flex;align-items:center;gap:8px;
+  background:var(--card);border:1px solid var(--line-2);border-radius:9px;padding:9px 13px;
+}
+.search input{border:none;background:none;outline:none;font-family:var(--sans);font-size:14px;flex:1;color:var(--ink)}
+.search input::placeholder{color:#B8B1A1}
+.chips{display:flex;gap:6px}
+.chips button{
+  font-family:var(--sans);font-size:13px;padding:7px 13px;border-radius:8px;cursor:pointer;
+  background:var(--card);border:1px solid var(--line-2);color:var(--ink-2);transition:.15s;
+}
+.chips button.on{background:#F7F3E9;border-color:#D9CEB5;color:var(--ink);box-shadow:0 1px 2px rgba(80,70,50,.06)}
+
+.timeline{position:relative;padding-left:26px}
+.timeline::before{content:"";position:absolute;left:4px;top:10px;bottom:10px;width:1px;background:var(--line)}
+.titem{position:relative;margin-bottom:10px}
+.titem::before{
+  content:"";position:absolute;left:-26px;top:19px;width:9px;height:9px;border-radius:50%;
+  background:#D8D2C4;
+}
+.titem.s::before{background:var(--red);box-shadow:0 0 0 4px rgba(179,58,58,.09)}
+.titem.c::before{background:var(--card);border:1.5px solid #BCB3A0;width:9px;height:9px}
+.tcard{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;transition:.15s}
+.tcard:hover{border-color:var(--line-2);background:#FFFEFB}
+.tcard .tm{
+  font-family:var(--mono);font-size:14.5px;color:#6B4A2A;background:var(--timebg);
+  padding:2px 8px;border-radius:5px;letter-spacing:.01em;
+}
+.tcard .ev{margin-top:9px;font-size:15.5px;line-height:1.6}
+
+.study-foot{display:flex;justify-content:space-between;align-items:center;gap:12px;
+  margin-top:26px;padding-top:22px;border-top:1px solid var(--line);flex-wrap:wrap}
+
+/* ============ 我的页 ============ */
+.mine{padding-top:34px;display:flex;flex-direction:column;gap:16px;max-width:880px}
+.mine h2{font-family:var(--serif);font-size:26px;font-weight:600;margin-bottom:8px}
+.sum{display:grid;grid-template-columns:repeat(5,1fr);gap:0;padding:20px 0}
+.sum div{text-align:center;border-right:1px solid var(--line);padding:0 8px}
+.sum div:last-child{border-right:none}
+.sum b{display:block;font-family:var(--mono);font-size:24px;font-weight:500}
+.sum i{display:block;font-style:normal;font-size:11px;letter-spacing:.12em;color:var(--muted);margin-top:5px;font-family:var(--mono)}
+.sec-head{display:flex;justify-content:space-between;align-items:center;padding:18px 22px 12px}
+.sec-head h3{font-size:15px;font-weight:500;letter-spacing:.02em}
+.sec-head span{font-family:var(--mono);font-size:11px;color:var(--muted);letter-spacing:.1em}
+.spark{padding:0 22px 6px}
+.hrow{
+  display:flex;align-items:center;gap:14px;padding:11px 22px;font-size:13.5px;
+  border-top:1px solid #F1ECE1;
+}
+.hrow .dt{font-family:var(--mono);font-size:12.5px;color:var(--muted);width:96px;flex:none}
+.hrow .sc{font-family:var(--mono);font-size:16px;color:var(--ink);width:42px;flex:none}
+.hrow .sc.low{color:var(--red)}
+.hrow .mc{font-family:var(--mono);font-size:12px;color:var(--muted);margin-left:auto}
+.mrow{display:flex;align-items:center;gap:12px;padding:12px 22px;border-top:1px solid #F1ECE1;font-size:14px}
+.mrow .nm{flex:1}
+.mrow .tmm{font-family:var(--mono);font-size:13px;color:#6B4A2A;background:var(--timebg);padding:1px 7px;border-radius:4px}
+.mrow .cnt{font-family:var(--mono);font-size:12px;color:var(--red);width:46px;text-align:right}
+.mrow .go{font-size:12.5px;color:var(--muted);border-bottom:1px dashed var(--line-2);cursor:pointer;white-space:nowrap}
+.mrow .go:hover{color:var(--ink)}
+.databar{display:flex;gap:10px;padding:8px 22px 22px;flex-wrap:wrap}
+.databar .btn{font-size:13px;padding:9px 18px;border-radius:8px}
+.hint{font-size:12.5px;color:var(--muted);line-height:1.7;padding:0 22px 20px}
+
+/* ============ 登录页 ============ */
+.login-wrap{min-height:78vh;display:flex;align-items:center;justify-content:center;padding:40px 0}
+.login-card{width:400px;max-width:100%;padding:42px 38px 34px}
+.login-card .eyebrow{margin-bottom:14px}
+.login-card h1{font-family:var(--serif);font-size:32px;font-weight:600;letter-spacing:.03em}
+.login-card .sub{margin-top:10px;font-size:13.5px;color:var(--muted);line-height:1.65}
+.field{margin-top:22px}
+.field label{display:block;font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--muted);margin-bottom:8px}
+.field input{
+  width:100%;font-family:var(--sans);font-size:15px;color:var(--ink);
+  background:var(--card);border:1px solid var(--line-2);border-radius:9px;padding:11px 14px;outline:none;
+  transition:.16s;
+}
+.field input:focus{border-color:var(--red);box-shadow:0 0 0 3px rgba(179,58,58,.08)}
+.login-card .btn{width:100%;margin-top:26px}
+.err{margin-top:14px;font-size:13px;color:var(--red);display:none}
+.err.on{display:block}
+.login-card .tip{margin-top:24px;padding-top:18px;border-top:1px solid var(--line);font-size:12px;color:var(--muted);text-align:center}
+
+/* ============ 用户管理 ============ */
+.admin{padding-top:34px}
+.admin-head{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
+.admin-head h2{font-family:var(--serif);font-size:26px;font-weight:600}
+.admin-head .who{display:flex;align-items:center;gap:14px;font-size:13px;color:var(--muted)}
+.admin-head .who b{font-weight:500;color:var(--ink)}
+.admin-head .who button{font-size:13px;background:none;border:none;color:var(--muted);cursor:pointer;border-bottom:1px dashed var(--line-2);padding-bottom:1px}
+.admin-head .who button:hover{color:var(--ink)}
+.toolbar{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.toolbar .search{max-width:280px}
+table{width:100%;border-collapse:collapse}
+th{
+  text-align:left;font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--muted);
+  font-weight:400;padding:12px 20px;border-bottom:1px solid var(--line);white-space:nowrap;
+}
+td{padding:14px 20px;border-bottom:1px solid #F1ECE1;font-size:14px;vertical-align:middle}
+tr:last-child td{border-bottom:none}
+tr.disabled td{opacity:.45}
+td.num{font-family:var(--mono);font-size:13.5px;color:var(--ink-2)}
+td .uname{font-weight:500}
+td .sub{display:block;font-family:var(--mono);font-size:11px;color:var(--muted);margin-top:2px}
+.role{font-family:var(--mono);font-size:11px;padding:2px 8px;border-radius:5px;border:1px solid}
+.role.admin{color:var(--red);border-color:rgba(179,58,58,.35);background:rgba(179,58,58,.05)}
+.role.user{color:var(--muted);border-color:var(--line-2)}
+.dot-on{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:6px;vertical-align:middle}
+.dot-off{display:inline-block;width:6px;height:6px;border-radius:50%;background:#C9C2B2;margin-right:6px;vertical-align:middle}
+.ops{display:flex;gap:12px;white-space:nowrap}
+.ops button{font-family:var(--sans);font-size:13px;background:none;border:none;padding:0;cursor:pointer;color:var(--ink-2);border-bottom:1px dashed transparent}
+.ops button:hover{color:var(--ink);border-bottom-color:var(--line-2)}
+.ops button.danger{color:var(--red)}
+.ops button.danger:hover{color:#8E2B2B}
+.ops button:disabled{color:#C9C2B2;cursor:not-allowed}
+.topnav .who{margin-left:22px;font-size:13px;color:var(--muted);display:flex;align-items:center;gap:10px}
+.topnav .who button{font-size:13px;background:none;border:none;color:var(--muted);cursor:pointer}
+.topnav .who button:hover{color:var(--ink)}
+
+@media (max-width:720px){
+  .wrap{padding:0 16px 80px}
+  .hero h1{font-size:32px}
+  .nav{grid-template-columns:repeat(13,1fr)}
+  .match{grid-template-columns:1fr 48px 1fr}
+  .setting{gap:24px}
+  .study{grid-template-columns:1fr;gap:22px}
+  .chap{position:static}
+  .chap ol{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}
+  .chap li{flex:none;font-size:13px;padding:6px 10px;white-space:nowrap}
+  .chap li i{display:none}
+  .sum{grid-template-columns:repeat(3,1fr);gap:18px 0}
+  .topnav{gap:16px}
+  .topnav .tabs{gap:16px}
+  .proto{right:8px;padding:6px}
+  .proto button{font-size:11px;padding:5px 7px}
+}
+</style>
+</head>
+<body>
+
+<div class="proto">
+  <span>PROTO</span>
+  <button data-go="start" class="on">① 开始页</button>
+  <button data-go="exam-choice">② 选择题</button>
+  <button data-go="exam-match">③ 连连看</button>
+  <button data-go="exam-order">④ 时序排序</button>
+  <button data-go="result">⑤ 结算页</button>
+  <button data-go="study">⑥ 学习页</button>
+  <button data-go="mine">⑦ 我的</button>
+  <button data-go="login">⑧ 登录页</button>
+  <button data-go="admin">⑨ 用户管理</button>
+</div>
+
+<div class="wrap">
+
+  <nav class="topnav off" id="navAdmin">
+    <div class="brand">时间线测验</div>
+    <div class="tabs">
+      <button class="on" data-go="admin">用户管理</button>
+    </div>
+    <div class="who">admin · 管理员 <button data-go="login">退出</button></div>
+  </nav>
+
+  <nav class="topnav" id="navUser">
+    <div class="brand">时间线测验</div>
+    <div class="tabs">
+      <button data-go="study">学习</button>
+      <button class="on" data-go="start">测验</button>
+      <button data-go="mine">我的</button>
+    </div>
+    <div class="who">张三 <button data-go="login">退出</button></div>
+  </nav>
+
+  <!-- ================= ① 开始页 ================= -->
+  <section class="screen on" id="start">
+    <div class="hero">
+      <div class="eyebrow">高中历史 · 合格考</div>
+      <h1>时间线<em>测验</em></h1>
+      <p>从 1840 到 2001 的中国近现代，以及两千年的朝代更迭。<br/>每次生成一张 25 题、100 分的卷子。</p>
+      <div class="rule"></div>
+    </div>
+
+    <div class="stats">
+      <div class="card stat"><b>139</b><i>知识点</i></div>
+      <div class="card stat"><b>41</b><i>★ 高频</i></div>
+      <div class="card stat"><b>29</b><i>✓ 次重点</i></div>
+      <div class="card stat"><b>25</b><i>每题 4 分</i></div>
+    </div>
+
+    <div class="card setting">
+      <div class="grp">
+        <div class="label">出题范围</div>
+        <div class="seg">
+          <button class="on">全部</button>
+          <button>近代</button>
+          <button>现代</button>
+          <button>朝代</button>
+        </div>
+      </div>
+      <div class="grp">
+        <div class="label">难度档</div>
+        <div class="seg">
+          <button>全部<small>139</small></button>
+          <button class="on">★ + ✓<small>70</small></button>
+          <button>仅 ★<small>41</small></button>
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-primary">生成试卷</button>
+      <button class="btn btn-ghost">重做上次的卷</button>
+    </div>
+
+    <div class="footlinks">
+      <a>错题本<span class="badge">7</span></a>
+      <a>历史成绩</a>
+      <a>题库说明</a>
+    </div>
+  </section>
+
+  <!-- ================= ② 选择题 ================= -->
+  <section class="screen" id="exam-choice">
+    <div class="exam-top">
+      <div class="qtxt">第 <b>02</b> / 25 题</div>
+      <div class="tag">选择题</div>
+      <div class="pbar"><i></i></div>
+      <div class="timer">02:14</div>
+      <button class="btn btn-ghost btn-sm">交卷</button>
+    </div>
+
+    <div class="nav">
+      <i class="done">1</i><i class="cur">2</i><i>3</i><i>4</i><i class="done">5</i><i>6</i><i>7</i><i>8</i>
+      <i>9</i><i>10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i>
+      <i>17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i>
+    </div>
+
+    <div class="qhead">单选题 · 4 分</div>
+    <div class="qstem"><span class="t">1858年</span> 签订的不平等条约是？</div>
+    <div class="qhint">选出唯一正确的一项</div>
+
+    <div class="opts">
+      <button class="opt"><span class="k">A</span>中英《南京条约》</button>
+      <button class="opt sel"><span class="k">B</span>中俄《瑷珲条约》、中英中法《天津条约》</button>
+      <button class="opt"><span class="k">C</span>中日《马关条约》</button>
+      <button class="opt"><span class="k">D</span>《辛丑条约》</button>
+    </div>
+
+    <div class="actions" style="justify-content:space-between;margin-top:36px">
+      <button class="btn btn-ghost btn-sm">← 上一题</button>
+      <div class="eyebrow">已答 4 / 25</div>
+      <button class="btn btn-primary btn-sm">下一题 →</button>
+    </div>
+  </section>
+
+  <!-- ================= ③ 连连看 ================= -->
+  <section class="screen" id="exam-match">
+    <div class="exam-top">
+      <div class="qtxt">第 <b>17</b> / 25 题</div>
+      <div class="tag">连连看</div>
+      <div class="pbar"><i style="width:76%"></i></div>
+      <div class="timer">08:41</div>
+      <button class="btn btn-ghost btn-sm">交卷</button>
+    </div>
+
+    <div class="nav">
+      <i class="done">1</i><i class="done">2</i><i class="done">3</i><i class="done">4</i><i class="done">5</i><i class="done">6</i><i class="done">7</i><i class="done">8</i>
+      <i class="done">9</i><i class="done">10</i><i class="done">11</i><i class="done">12</i><i class="done">13</i><i class="done">14</i><i class="done">15</i><i class="done">16</i>
+      <i class="cur">17</i><i>18</i><i>19</i><i>20</i><i>21</i><i>22</i><i>23</i><i>24</i><i>25</i>
+    </div>
+
+    <div class="qhead">连连看 · 4 分</div>
+    <div class="qstem">把事件与它发生的时间连接起来</div>
+    <div class="qhint">点击左侧事件，再点击右侧时间即可连线；再次点击可断开 · 每连对 1 对得 1 分</div>
+
+    <div class="match" id="matchBox">
+      <svg id="matchSvg"></svg>
+      <div class="mcol mleft" id="mLeft">
+        <div class="mitem linked" data-key="a">九一八事变爆发<span class="dot"></span></div>
+        <div class="mitem" data-key="b">西安事变<span class="dot"></span></div>
+        <div class="mitem sel" data-key="c">卢沟桥事变<span class="dot"></span></div>
+        <div class="mitem" data-key="d">南京大屠杀<span class="dot"></span></div>
+      </div>
+      <div></div>
+      <div class="mcol mright" id="mRight">
+        <div class="mitem" data-key="c"><span class="dot"></span><span class="yr">1937年7月7日</span></div>
+        <div class="mitem linked" data-key="a"><span class="dot"></span><span class="yr">1931年9月18日</span></div>
+        <div class="mitem" data-key="d"><span class="dot"></span><span class="yr">1937年12月</span></div>
+        <div class="mitem" data-key="b"><span class="dot"></span><span class="yr">1936年12月12日</span></div>
+      </div>
+    </div>
+
+    <div class="actions" style="justify-content:space-between;margin-top:36px">
+      <button class="btn btn-ghost btn-sm">← 上一题</button>
+      <div class="eyebrow">已连 1 / 4 对</div>
+      <button class="btn btn-primary btn-sm" disabled style="opacity:.4;cursor:not-allowed">确认本题</button>
+    </div>
+  </section>
+
+  <!-- ================= ④ 时序排序 ================= -->
+  <section class="screen" id="exam-order">
+    <div class="exam-top">
+      <div class="qtxt">第 <b>22</b> / 25 题</div>
+      <div class="tag">时序排序</div>
+      <div class="pbar"><i style="width:88%"></i></div>
+      <div class="timer">11:03</div>
+      <button class="btn btn-ghost btn-sm">交卷</button>
+    </div>
+
+    <div class="nav">
+      <i class="done">1</i><i class="done">2</i><i class="done">3</i><i class="done">4</i><i class="done">5</i><i class="done">6</i><i class="done">7</i><i class="done">8</i>
+      <i class="done">9</i><i class="done">10</i><i class="done">11</i><i class="done">12</i><i class="done">13</i><i class="done">14</i><i class="done">15</i><i class="done">16</i>
+      <i class="done">17</i><i class="done">18</i><i class="done">19</i><i class="done">20</i><i class="done">21</i><i class="cur">22</i><i>23</i><i>24</i><i>25</i>
+    </div>
+
+    <div class="qhead">时序排序 · 4 分</div>
+    <div class="qstem">按时间先后顺序排列下列事件</div>
+    <div class="qhint">按住任意一行上下拖动（触屏可直接拖）或用 ↑ ↓ 微调 · 每项排对位置得 1 分</div>
+
+    <div class="order">
+      <div class="oitem"><span class="grip">⠿</span><span class="idx">01</span><span class="txt">太平天国运动失败</span><span class="mv"><button data-dir="up">▲</button><button data-dir="down">▼</button></span></div>
+      <div class="oitem"><span class="grip">⠿</span><span class="idx">02</span><span class="txt">八国联军侵华</span><span class="mv"><button data-dir="up">▲</button><button data-dir="down">▼</button></span></div>
+      <div class="oitem"><span class="grip">⠿</span><span class="idx">03</span><span class="txt">戊戌变法运动</span><span class="mv"><button data-dir="up">▲</button><button data-dir="down">▼</button></span></div>
+      <div class="oitem"><span class="grip">⠿</span><span class="idx">04</span><span class="txt">中法战争</span><span class="mv"><button data-dir="up">▲</button><button data-dir="down">▼</button></span></div>
+    </div>
+
+    <div class="actions" style="justify-content:space-between;margin-top:36px">
+      <button class="btn btn-ghost btn-sm">← 上一题</button>
+      <div class="eyebrow">已答 21 / 25</div>
+      <button class="btn btn-primary btn-sm">下一题 →</button>
+    </div>
+  </section>
+
+  <!-- ================= ⑤ 结算页 ================= -->
+  <section class="screen" id="result">
+    <div class="eyebrow" style="margin-top:44px">本次成绩</div>
+
+    <div class="card result-head">
+      <div>
+        <div class="score-big">80<span>/100</span></div>
+        <div class="score-meta">用时 14:26 · 2025-12-06</div>
+      </div>
+      <div class="brk">
+        <div class="brk-row"><span class="nm">单选题</span><span class="bar"><i style="width:80%"></i></span><span class="vl">12/15</span></div>
+        <div class="brk-row"><span class="nm">连连看</span><span class="bar"><i class="low" style="width:60%"></i></span><span class="vl">3/5</span></div>
+        <div class="brk-row"><span class="nm">时序排序</span><span class="bar"><i style="width:100%"></i></span><span class="vl">5/5</span></div>
+      </div>
+    </div>
+
+    <div class="actions" style="margin-top:20px">
+      <button class="btn btn-primary btn-sm">再来一张</button>
+      <button class="btn btn-ghost btn-sm">只练错题（7）</button>
+      <button class="btn btn-ghost btn-sm">回首页</button>
+    </div>
+
+    <div class="rlist">
+      <div class="card rq">
+        <span class="mark bad"></span><span class="no">07</span>
+        <div class="body">
+          <div class="stem"><span style="font-family:var(--mono);background:var(--timebg);padding:1px 7px;border-radius:4px">1915年9月</span> 发生的历史事件是？</div>
+          <div class="ans"><span>你的答案 <b class="bad">A 五四运动爆发</b></span><span>正确答案 <b class="ok">B 陈独秀创办《青年杂志》，新文化运动开始</b></span></div>
+          <div class="note"><span class="star">★</span> 年表原文 · <em>1915年9月：陈独秀创办《青年杂志》，新文化运动开始</em></div>
+        </div>
+      </div>
+
+      <div class="card rq">
+        <span class="mark bad"></span><span class="no">17</span>
+        <div class="body">
+          <div class="stem">连连看 · 事件与时间配对（4 对）</div>
+          <div class="ans"><span>你的答案 <b class="bad">3 / 4 对</b></span><span>得 3 分</span></div>
+          <div class="note">
+            <span class="chk">✓</span> 1931年9月18日 — 九一八事变爆发<br/>
+            <span class="chk">✓</span> 1936年12月12日 — 西安事变<br/>
+            <span class="star">★</span> 1937年7月7日 — 卢沟桥事变，中国全面抗战开始<br/>
+            <span class="star">★</span> 1937年12月 — 南京大屠杀
+          </div>
+        </div>
+      </div>
+
+      <div class="card rq">
+        <span class="mark ok"></span><span class="no">22</span>
+        <div class="body">
+          <div class="stem">时序排序 · 太平天国失败 / 八国联军 / 戊戌变法 / 中法战争</div>
+          <div class="ans"><span>你的答案 <b class="ok">4 / 4 位置正确</b></span><span>得 4 分</span></div>
+          <div class="note">
+            正确顺序 · <em>太平天国失败 1864 → 中法战争 1884 → 戊戌变法 1898 → 八国联军 1900</em>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ⑧ 登录页 ================= -->
+  <section class="screen" id="login">
+    <div class="login-wrap">
+      <div class="card login-card">
+        <div class="eyebrow">高中历史 · 合格考</div>
+        <h1>时间线测验</h1>
+        <p class="sub">登录后继续你的学习与测验记录。</p>
+
+        <div class="field">
+          <label>用户名</label>
+          <input value="zhangsan" />
+        </div>
+        <div class="field">
+          <label>密码</label>
+          <input type="password" value="········" />
+        </div>
+
+        <button class="btn btn-primary">登录</button>
+        <div class="err">用户名或密码不正确</div>
+        <div class="tip">账号由管理员分配</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ⑨ 用户管理（admin） ================= -->
+  <section class="screen" id="admin">
+    <div class="admin">
+      <div class="admin-head">
+        <div>
+          <div class="eyebrow">管理员</div>
+          <h2 style="margin-top:6px">用户管理</h2>
+        </div>
+      </div>
+
+      <div class="card sum" style="margin-bottom:16px">
+        <div><b>12</b><i>用户总数</i></div>
+        <div><b>10</b><i>启用中</i></div>
+        <div><b>2</b><i>已停用</i></div>
+        <div><b>5</b><i>本周活跃</i></div>
+      </div>
+
+      <div class="card">
+        <div class="toolbar">
+          <div class="search">
+            <span style="color:#B8B1A1;font-size:14px">⌕</span>
+            <input placeholder="搜索用户名" />
+          </div>
+          <button class="btn btn-primary btn-sm" style="margin-left:auto">+ 新增用户</button>
+        </div>
+        <div style="overflow-x:auto">
+          <table>
+            <thead>
+              <tr>
+                <th>用户名</th><th>角色</th><th>状态</th>
+                <th>成绩数</th><th>错题数</th><th>平均分</th><th>最近登录</th><th>操作</th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr class="">
+              <td><span class="uname">admin</span><span class="sub">管理员</span></td>
+              <td><span class="role admin">admin</span></td>
+              <td><span class="dot-on"></span>启用</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num">—</td>
+              <td class="num" style="font-size:12.5px;color:var(--muted)">12-06 09:12</td>
+              <td><div class="ops">
+                <button>详情</button><button>重置密码</button>
+                <button disabled>停用</button><button class="danger" disabled>删除</button>
+              </div></td>
+            </tr>
+            <tr class="">
+              <td><span class="uname">张三</span><span class="sub">zhangsan</span></td>
+              <td><span class="role user">user</span></td>
+              <td><span class="dot-on"></span>启用</td>
+              <td class="num">12</td>
+              <td class="num">23</td>
+              <td class="num">76</td>
+              <td class="num" style="font-size:12.5px;color:var(--muted)">12-06 11:24</td>
+              <td><div class="ops">
+                <button>详情</button><button>重置密码</button>
+                <button>停用</button><button class="danger">删除</button>
+              </div></td>
+            </tr>
+            <tr class="">
+              <td><span class="uname">李四</span><span class="sub">lisi</span></td>
+              <td><span class="role user">user</span></td>
+              <td><span class="dot-on"></span>启用</td>
+              <td class="num">5</td>
+              <td class="num">8</td>
+              <td class="num">81</td>
+              <td class="num" style="font-size:12.5px;color:var(--muted)">12-05 20:10</td>
+              <td><div class="ops">
+                <button>详情</button><button>重置密码</button>
+                <button>停用</button><button class="danger">删除</button>
+              </div></td>
+            </tr>
+            <tr class="disabled">
+              <td><span class="uname">王五</span><span class="sub">wangwu</span></td>
+              <td><span class="role user">user</span></td>
+              <td><span class="dot-off"></span>停用</td>
+              <td class="num">0</td>
+              <td class="num">0</td>
+              <td class="num">—</td>
+              <td class="num" style="font-size:12.5px;color:var(--muted)">11-28 08:00</td>
+              <td><div class="ops">
+                <button>详情</button><button>重置密码</button>
+                <button>启用</button><button class="danger">删除</button>
+              </div></td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <p class="hint" style="padding:14px 2px 0">每位用户的数据单独存放在服务器的一个 JSON 文件中；删除用户会同时删除其成绩、错题与学习进度。</p>
+    </div>
+  </section>
+
+  <!-- ================= ⑥ 学习页 ================= -->
+  <section class="screen" id="study">
+    <div class="study">
+      <aside class="chap">
+        <div class="chap-head"><span>章节目录</span><span>已读 2 / 11</span></div>
+        <ol>
+        <li class="read"><b>01</b><span>列强侵略与抗争</span><i>7</i></li>
+        <li class="read"><b>02</b><span>洋务运动与边疆危机</span><i>5</i></li>
+        <li class="on"><b>03</b><span>戊戌变法与义和团</span><i>6</i></li>
+        <li class=""><b>04</b><span>辛亥革命与民国初年</span><i>12</i></li>
+        <li class=""><b>05</b><span>中共成立与国民革命</span><i>10</i></li>
+        <li class=""><b>06</b><span>土地革命与红军长征</span><i>14</i></li>
+        <li class=""><b>07</b><span>全民族抗战</span><i>13</i></li>
+        <li class=""><b>08</b><span>抗战胜利与解放战争</span><i>15</i></li>
+        <li class=""><b>09</b><span>建国与社会主义建设</span><i>18</i></li>
+        <li class=""><b>10</b><span>改革开放与世纪之交</span><i>15</i></li>
+        <li class=""><b>11</b><span>中国古代朝代</span><i>24</i></li>
+        </ol>
+      </aside>
+
+      <div class="read">
+        <div class="chapter-head">
+          <div style="display:flex;justify-content:space-between;align-items:baseline">
+            <div class="eyebrow">第 03 章 · 1895—1901</div>
+            <div class="eyebrow" style="letter-spacing:.08em">本章 6 条 · ★ 2 · ✓ 2</div>
+          </div>
+          <h2>戊戌变法与义和团</h2>
+          <p class="intro">《马关条约》之后，维新、义和团与《辛丑条约》——清廷的最后挣扎。</p>
+        </div>
+
+        <div class="tools">
+          <div class="search">
+            <span style="color:#B8B1A1;font-size:14px">⌕</span>
+            <input placeholder="搜索事件或年份，例如 1937" />
+          </div>
+          <div class="chips">
+            <button class="on">全部</button>
+            <button>仅 ★</button>
+            <button>仅 ✓</button>
+          </div>
+        </div>
+
+        <div class="timeline">
+        <div class="titem s">
+          <div class="tcard">
+            <span class="tm">1895年</span>
+            <div class="ev">中日《马关条约》签订<span class="chk">✓</span></div>
+          </div>
+        </div>
+        <div class="titem ">
+          <div class="tcard">
+            <span class="tm">1895年5—10月</span>
+            <div class="ev">台湾义勇军和刘永福黑旗军武装反抗日本占据台湾</div>
+          </div>
+        </div>
+        <div class="titem ">
+          <div class="tcard">
+            <span class="tm">1895年11月</span>
+            <div class="ev">“三国干涉还辽”</div>
+          </div>
+        </div>
+        <div class="titem s">
+          <div class="tcard">
+            <span class="tm">1898年</span>
+            <div class="ev">戊戌变法运动<span class="star">★</span></div>
+          </div>
+        </div>
+        <div class="titem s">
+          <div class="tcard">
+            <span class="tm">1900年</span>
+            <div class="ev">义和团运动达到高潮；八国联军侵华<span class="star">★</span></div>
+          </div>
+        </div>
+        <div class="titem c">
+          <div class="tcard">
+            <span class="tm">1901年</span>
+            <div class="ev">《辛丑条约》签订<span class="chk">✓</span></div>
+          </div>
+        </div>
+        </div>
+
+        <div class="study-foot">
+          <button class="btn btn-ghost btn-sm">← 上一节</button>
+          <div style="display:flex;gap:10px;margin-left:auto">
+            <button class="btn btn-ghost btn-sm">本节自测 · 5 题</button>
+            <button class="btn btn-primary btn-sm">标记已读，下一节 →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ⑦ 我的 ================= -->
+  <section class="screen" id="mine">
+    <div class="mine">
+      <div>
+        <div class="eyebrow">我的</div>
+        <h2 style="margin-top:8px">数据与记录</h2>
+      </div>
+
+      <div class="card sum">
+        <div><b>12</b><i>做题张数</i></div>
+        <div><b>76</b><i>平均分</i></div>
+        <div><b>92</b><i>最高分</i></div>
+        <div><b>23</b><i>错题条数</i></div>
+        <div><b>2</b><i>已读章节</i></div>
+      </div>
+
+      <div class="card">
+        <div class="sec-head"><h3>历史成绩</h3><span>最近 5 次</span></div>
+        <div class="spark">
+          <svg viewBox="0 0 520 70" width="100%" height="70" preserveAspectRatio="none">
+            <polyline points="10,44 132,22 254,56 376,38 498,30"
+              fill="none" stroke="#B33A3A" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+            <g fill="#B33A3A">
+              <circle cx="10" cy="44" r="3"/><circle cx="132" cy="22" r="3"/>
+              <circle cx="254" cy="56" r="3"/><circle cx="376" cy="38" r="3"/>
+              <circle cx="498" cy="30" r="3"/>
+            </g>
+          </svg>
+        </div>
+          <div class="hrow"><span class="dt">2025-12-06</span><span class="sc low">80</span><span class="mc">12/15 · 3/5 · 5/5</span><span class="mc">用时 14:26</span></div>
+          <div class="hrow"><span class="dt">2025-12-05</span><span class="sc ">92</span><span class="mc">15/15 · 4/5 · 4/5</span><span class="mc">用时 11:48</span></div>
+          <div class="hrow"><span class="dt">2025-12-04</span><span class="sc low">68</span><span class="mc">10/15 · 2/5 · 4/5</span><span class="mc">用时 16:02</span></div>
+          <div class="hrow"><span class="dt">2025-12-03</span><span class="sc ">76</span><span class="mc">11/15 · 4/5 · 4/5</span><span class="mc">用时 13:15</span></div>
+          <div class="hrow"><span class="dt">2025-12-01</span><span class="sc ">84</span><span class="mc">13/15 · 3/5 · 5/5</span><span class="mc">用时 12:30</span></div>
+      </div>
+
+      <div class="card">
+        <div class="sec-head"><h3>错题本</h3><span>按错误次数排序 · 共 23 条</span></div>
+          <div class="mrow"><span class="nm">西安事变<span class="star">★</span></span><span class="tmm">1936年12月12日</span><span class="cnt">错 3 次</span><span class="go">去复习</span></div>
+          <div class="mrow"><span class="nm">《辛丑条约》签订<span class="chk">✓</span></span><span class="tmm">1901年</span><span class="cnt">错 2 次</span><span class="go">去复习</span></div>
+          <div class="mrow"><span class="nm">遵义会议召开<span class="star">★</span></span><span class="tmm">1935年1月</span><span class="cnt">错 2 次</span><span class="go">去复习</span></div>
+          <div class="mrow"><span class="nm">汪辜会谈</span><span class="tmm">1993年</span><span class="cnt">错 1 次</span><span class="go">去复习</span></div>
+        <div class="databar" style="padding-top:16px">
+          <button class="btn btn-primary btn-sm">只练错题 · 一张卷</button>
+          <button class="btn btn-ghost btn-sm">导出错题</button>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="sec-head"><h3>数据管理</h3><span>已同步到服务器</span></div>
+        <p class="hint">成绩、错题与学习进度都保存在服务器上，换设备或换浏览器登录同一账号即可看到；仍建议定期导出备份。</p>
+        <div class="databar">
+          <button class="btn btn-ghost btn-sm">导出我的数据</button>
+          <button class="btn btn-ghost btn-sm" style="color:var(--red)">清空我的数据</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<script>
+// 原型页面切换
+const screens = [...document.querySelectorAll('.screen')];
+document.querySelectorAll('.proto button').forEach(b => {
+  b.onclick = () => {
+    document.querySelectorAll('.proto button').forEach(x => x.classList.remove('on'));
+    b.classList.add('on');
+    screens.forEach(s => s.classList.toggle('on', s.id === b.dataset.go));
+    const bare = b.dataset.go.startsWith('exam-') || b.dataset.go === 'login';
+    document.body.classList.toggle('exam-mode', bare);
+    const isAdmin = b.dataset.go === 'admin';
+    document.getElementById('navAdmin').classList.toggle('off', !isAdmin);
+    document.getElementById('navUser').classList.toggle('off', isAdmin);
+    document.querySelectorAll('.topnav .tabs button').forEach(x => {
+      x.classList.toggle('on', x.dataset.go === b.dataset.go);
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    setTimeout(drawLines, 40);
+  };
+});
+
+document.querySelectorAll('.topnav .tabs button').forEach(b => {
+  b.onclick = () => document.querySelector('.proto button[data-go="' + b.dataset.go + '"]').click();
+});
+
+// 连线绘制（原型：仅演示一条已连好的线）
+function drawLines() {
+  const box = document.getElementById('matchBox');
+  if (!box || !document.getElementById('exam-match').classList.contains('on')) return;
+  const svg = document.getElementById('matchSvg');
+  const r = box.getBoundingClientRect();
+  svg.setAttribute('viewBox', '0 0 ' + r.width + ' ' + r.height);
+  svg.innerHTML = '';
+  const pairs = [['a','a']]; // 已连：左 a ↔ 右 a
+  pairs.forEach(([l, rr]) => {
+    const L = box.querySelector('.mleft [data-key="' + l + '"]');
+    const R = box.querySelector('.mright [data-key="' + rr + '"]');
+    if (!L || !R) return;
+    const lr = L.getBoundingClientRect(), rr2 = R.getBoundingClientRect();
+    const x1 = lr.right - r.left, y1 = lr.top - r.top + lr.height / 2;
+    const x2 = rr2.left - r.left, y2 = rr2.top - r.top + rr2.height / 2;
+    const mx = (x1 + x2) / 2;
+    const p = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+    p.setAttribute('d', 'M' + x1 + ',' + y1 + ' C' + mx + ',' + y1 + ' ' + mx + ',' + y2 + ' ' + x2 + ',' + y2);
+    p.setAttribute('fill', 'none');
+    p.setAttribute('stroke', '#6B6355');
+    p.setAttribute('stroke-width', '2');
+    p.setAttribute('stroke-linecap', 'round');
+    p.setAttribute('opacity', '.85');
+    svg.appendChild(p);
+  });
+}
+window.addEventListener('resize', drawLines);
+setTimeout(drawLines, 200);
+
+// 时序排序：指针事件拖拽（桌面 + 触屏通用）+ ↑↓ 微调
+(function () {
+  const list = document.querySelector('.order');
+  if (!list) return;
+  let drag = null;
+
+  const renumber = () => [...list.children].forEach((el, i) => {
+    el.querySelector('.idx').textContent = String(i + 1).padStart(2, '0');
+  });
+
+  list.addEventListener('pointerdown', (e) => {
+    if (e.target.closest('button')) return;
+    const item = e.target.closest('.oitem');
+    if (!item) return;
+    e.preventDefault();
+    item.setPointerCapture(e.pointerId);
+    drag = { item, id: e.pointerId, startY: e.clientY, active: false };
+  });
+
+  list.addEventListener('pointermove', (e) => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const item = drag.item;
+    if (!drag.active) {
+      if (Math.abs(e.clientY - drag.startY) < 4) return;
+      drag.active = true;
+      item.classList.add('dragging');
+    }
+    const gap = 10;
+    const prev = item.previousElementSibling;
+    const next = item.nextElementSibling;
+    if (prev) {
+      const r = prev.getBoundingClientRect();
+      if (e.clientY < r.top + r.height / 2) {
+        list.insertBefore(item, prev);
+        drag.startY -= prev.offsetHeight + gap;
+        renumber();
+      }
+    }
+    if (next) {
+      const r = next.getBoundingClientRect();
+      if (e.clientY > r.top + r.height / 2) {
+        list.insertBefore(item, next.nextElementSibling);
+        drag.startY += next.offsetHeight + gap;
+        renumber();
+      }
+    }
+    item.style.transform = 'translateY(' + (e.clientY - drag.startY) + 'px)';
+  });
+
+  const endDrag = () => {
+    if (!drag) return;
+    drag.item.style.transform = '';
+    drag.item.classList.remove('dragging');
+    drag = null;
+    renumber();
+  };
+  list.addEventListener('pointerup', endDrag);
+  list.addEventListener('pointercancel', endDrag);
+
+  list.addEventListener('click', (e) => {
+    const btn = e.target.closest('button');
+    if (!btn) return;
+    const item = btn.closest('.oitem');
+    const dir = btn.dataset.dir;
+    if (dir === 'up' && item.previousElementSibling) list.insertBefore(item, item.previousElementSibling);
+    if (dir === 'down' && item.nextElementSibling) list.insertBefore(item.nextElementSibling, item);
+    renumber();
+  });
+})();
+
+document.querySelectorAll('.login-card .btn').forEach(b => {
+  b.onclick = () => document.querySelector('.login-card .err').classList.add('on');
+});
+
+// 选项点选演示
+document.querySelectorAll('.opts').forEach(g => {
+  g.querySelectorAll('.opt').forEach(o => o.onclick = () => {
+    g.querySelectorAll('.opt').forEach(x => x.classList.remove('sel'));
+    o.classList.add('sel');
+  });
+});
+</script>
+</body>
+</html>

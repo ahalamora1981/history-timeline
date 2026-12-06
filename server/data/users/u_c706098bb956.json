@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "userId": "u_c706098bb956",
+  "updatedAt": "2026-12-06T08:00:43.361Z",
+  "settings": {
+    "scope": "all",
+    "level": "checked"
+  },
+  "paper": {
+    "seed": 1247712521,
+    "createdAt": "2026-12-06T08:00:41.415Z",
+    "index": 0,
+    "elapsed": 1,
+    "answers": {},
+    "confirmed": [],
+    "settings": {
+      "scope": "all",
+      "level": "checked"
+    },
+    "focusIds": []
+  },
+  "history": [],
+  "mistakes": [],
+  "study": {
+    "readChapters": [],
+    "lastChapterId": "c01",
+    "readAt": {}
+  }
+}
