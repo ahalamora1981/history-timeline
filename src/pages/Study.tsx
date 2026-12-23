@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { chapterById, chapterCounts, chapterItems, chapterOfItem } from '../data/chapters';
+import { chapterById, chapterCounts, chapterItems, chapterOfItem, chapterTabs, tabOfChapter, type ChapterTabId } from '../data/chapters';
 import { allItems, displayTime, type KItem } from '../data/knowledge';
 import { mulberry32 } from '../lib/rng';
 import { makeChoice } from '../lib/quiz/choice';
@@ -22,6 +22,8 @@ type LevelFilter = 'all' | 'star' | 'check';
 export default function Study({ study, focusItemId, onStudyChange, onMistakes, mistakes, onClearFocus }: Props) {
   const initialChapter = focusItemId ? chapterOfItem(focusItemId) : study.lastChapterId || 'c01';
   const [chapterId, setChapterId] = useState(initialChapter);
+  const [tabId, setTabId] = useState<ChapterTabId>(() => tabOfChapter(initialChapter));
+  const lastOfTab = useRef<Record<string, string>>({});
   const [query, setQuery] = useState('');
   const [filter, setFilter] = useState<LevelFilter>('all');
   const [highlight, setHighlight] = useState<string | null>(focusItemId);
@@ -29,6 +31,9 @@ export default function Study({ study, focusItemId, onStudyChange, onMistakes, m
   const listRef = useRef<HTMLDivElement>(null);
 
   const chapter = chapterById.get(chapterId)!;
+  const activeTab = chapterTabs.find((t) => t.id === tabId) ?? chapterTabs[0];
+  const activeIndex = activeTab.chapters.findIndex((c) => c.id === chapterId);
+  const countOf = (id: string) => chapterCounts.find((c) => c.id === id)?.count ?? 0;
   const chapListRef = useRef<HTMLOListElement>(null);
 
   // 移动端目录是横向滚动条，切换章节后把当前项滚到中间
@@ -45,7 +50,9 @@ export default function Study({ study, focusItemId, onStudyChange, onMistakes, m
 
   useEffect(() => {
     if (!focusItemId) return;
-    setChapterId(chapterOfItem(focusItemId));
+    const target = chapterOfItem(focusItemId);
+    setChapterId(target);
+    setTabId(tabOfChapter(target));
     setHighlight(focusItemId);
     const t = window.setTimeout(() => {
       const el = listRef.current?.querySelector<HTMLElement>(`[data-item="${focusItemId}"]`);
@@ -79,16 +86,30 @@ export default function Study({ study, focusItemId, onStudyChange, onMistakes, m
 
   const switchChapter = (id: string) => {
     setChapterId(id);
+    setTabId(tabOfChapter(id));
+    lastOfTab.current[tabOfChapter(id)] = id;
     setQuery('');
     onStudyChange({ lastChapterId: id });
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
-  const chapterIdx = chapterCounts.findIndex((c) => c.id === chapterId);
-  const isLast = chapterIdx === chapterCounts.length - 1;
+  const selectTab = (id: ChapterTabId) => {
+    if (id === tabId) return;
+    const tab = chapterTabs.find((t) => t.id === id);
+    if (!tab || tab.chapters.length === 0) return;
+    if (tab.chapters.some((c) => c.id === chapterId)) {
+      setTabId(id);
+      return;
+    }
+    const remembered = lastOfTab.current[id];
+    const target = tab.chapters.find((c) => c.id === remembered) ?? tab.chapters[0];
+    switchChapter(target.id);
+  };
+
+  const isLast = activeIndex === activeTab.chapters.length - 1;
 
   const goNext = () => {
-    const next = chapterCounts[chapterIdx + 1];
+    const next = activeTab.chapters[activeIndex + 1];
     if (next) switchChapter(next.id);
   };
 
@@ -99,15 +120,30 @@ export default function Study({ study, focusItemId, onStudyChange, onMistakes, m
           <span>章节目录</span>
           <span>{chapterCounts.length} 节</span>
         </div>
+        <div className="chap-tabs" role="tablist" aria-label="章节目录分类">
+          {chapterTabs.map((t) => (
+            <button
+              key={t.id}
+              type="button"
+              role="tab"
+              aria-selected={t.id === tabId}
+              className={t.id === tabId ? 'on' : ''}
+              onClick={() => selectTab(t.id)}
+            >
+              {t.name}
+              <i>{t.chapters.length}</i>
+            </button>
+          ))}
+        </div>
         <ol ref={chapListRef}>
-          {chapterCounts.map((c) => {
+          {activeTab.chapters.map((c, i) => {
             const cls = [];
             if (c.id === chapterId && !searching) cls.push('on');
             return (
               <li key={c.id} data-chap={c.id} className={cls.join(' ')} onClick={() => switchChapter(c.id)}>
-                <b>{c.id.slice(1)}</b>
+                <b>{String(i + 1).padStart(2, '0')}</b>
                 <span>{c.title}</span>
-                <i>{c.count}</i>
+                <i>{countOf(c.id)}</i>
               </li>
             );
           })}
@@ -117,7 +153,7 @@ export default function Study({ study, focusItemId, onStudyChange, onMistakes, m
       <div className="read" ref={listRef}>
         <div className="chapter-head">
           <div className="ch-meta">
-            <div className="eyebrow">{searching ? '搜索结果' : `第 ${chapterId.slice(1)} 章 · ${chapter.period}`}</div>
+            <div className="eyebrow">{searching ? '搜索结果' : `第 ${activeIndex + 1} 章 · ${chapter.period}`}</div>
             {!searching && (
               <div className="eyebrow meta-nums">
                 本章 {items.length} 条 · ★ {starCount} · ✓ {checkCount}
@@ -162,8 +198,8 @@ export default function Study({ study, focusItemId, onStudyChange, onMistakes, m
             <button
               className="btn btn-ghost btn-sm"
               onClick={() => {
-                const idx = chapterCounts.findIndex((c) => c.id === chapterId);
-                if (idx > 0) switchChapter(chapterCounts[idx - 1].id);
+                const prev = activeTab.chapters[activeIndex - 1];
+                if (prev) switchChapter(prev.id);
               }}
             >
               ← 上一节

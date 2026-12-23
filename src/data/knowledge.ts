@@ -16,7 +16,7 @@ export interface KItem {
   note?: string;
 }
 
-export type BlockId = 'jindai' | 'xiandai' | 'dynasty';
+export type BlockId = 'jindai' | 'xiandai' | 'ancient' | 'dynasty' | 'world';
 
 interface RawBlock {
   id: string;

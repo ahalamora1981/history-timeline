@@ -44,7 +44,7 @@ for (let seed = 1; seed <= 40; seed++) {
 }
 
 // 范围/难度组合
-for (const scope of ['all', 'jindai', 'xiandai', 'dynasty'] as const) {
+for (const scope of ['all', 'jindai', 'xiandai', 'ancient', 'dynasty', 'world'] as const) {
   for (const level of ['all', 'checked', 'star'] as const) {
     for (let seed = 1; seed <= 5; seed++) {
       const paper = generatePaper(seed * 104729, { scope, level });

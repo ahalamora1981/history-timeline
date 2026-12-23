@@ -15,7 +15,7 @@ export interface UserStat extends PublicUser {
   avgScore: number | null;
 }
 
-export type Scope = 'all' | 'jindai' | 'xiandai' | 'dynasty';
+export type Scope = 'all' | 'jindai' | 'xiandai' | 'ancient' | 'dynasty' | 'world';
 export type LevelFilter = 'all' | 'checked' | 'star';
 
 export interface Settings {

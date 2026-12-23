@@ -41,9 +41,11 @@ export function available(ctx: GenContext): KItem[] {
 }
 
 const DEFAULT_PLAN: [BlockId, number][] = [
-  ['jindai', 0.6],
-  ['xiandai', 0.25],
-  ['dynasty', 0.15],
+  ['jindai', 0.3],
+  ['xiandai', 0.16],
+  ['world', 0.37],
+  ['ancient', 0.1],
+  ['dynasty', 0.07],
 ];
 
 export function blockPlan(rng: Rng, scope: Scope): BlockId {

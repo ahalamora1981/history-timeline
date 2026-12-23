@@ -27,7 +27,7 @@ const num = (v: unknown, fallback = 0): number =>
 function badSettings(body: unknown): Settings | null {
   const b = body as Partial<Settings> | null;
   if (!b) return null;
-  const scopes = ['all', 'jindai', 'xiandai', 'dynasty'];
+  const scopes = ['all', 'jindai', 'xiandai', 'ancient', 'dynasty', 'world'];
   const levels = ['all', 'checked', 'star'];
   if (!scopes.includes(String(b.scope)) || !levels.includes(String(b.level))) return null;
   return { scope: b.scope as Settings['scope'], level: b.level as Settings['level'] };

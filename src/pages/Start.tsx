@@ -21,7 +21,9 @@ const SCOPES: { key: Scope; label: string }[] = [
   { key: 'all', label: '全部' },
   { key: 'jindai', label: '侧重近代' },
   { key: 'xiandai', label: '侧重现代' },
+  { key: 'ancient', label: '侧重古代史' },
   { key: 'dynasty', label: '侧重朝代' },
+  { key: 'world', label: '侧重世界' },
 ];
 
 const LEVELS: { key: LevelFilter; label: string }[] = [
@@ -61,7 +63,7 @@ export default function Start(props: Props) {
           时间线<em>测验</em>
         </h1>
         <p>
-          从 1840 到 2001 的中国近现代，以及两千年的朝代更迭。
+          从远古到当代的中国史，以及从古代文明到当代的世界史。
           <br />
           每次生成一张 25 题、100 分的卷子。
         </p>

@@ -1,25 +1,25 @@
 {
   "meta": {
-    "source": "images/IMG_20261206_1031~1033*.jpg（高中历史合格考时间类知识点）",
+    "source": "images/V1-China/*.jpg（高中历史合格考时间类知识点）; images/V2-China&World/*.heic（《中外历史纲要（下）》附录 中外历史大事年表 p146—156，含世界史及中国史补充）",
     "extractedAt": "见文件生成时间",
     "note": "start/end 为 [年, 月, 日] 或 [年, 月] 或 [年]；公元前用负数表示。precision 描述时间精度。",
-    "blocks": 2,
+    "blocks": 4,
     "markLegend": {
       "★": "星号 —— 重要程度：高（原图红色五角星，部分为快速手绘的星形带斜线）",
       "✓": "打勾 —— 重要程度：中（原图红色对勾）",
       "": "无标记 —— 重要程度：低"
     },
     "markStats": {
-      "high": 41,
-      "medium": 30,
-      "low": 68
+      "high": 83,
+      "medium": 66,
+      "low": 158
     },
     "levels": {
       "high": "★ 高",
       "medium": "✓ 中",
       "low": "无标记 低"
     },
-    "total": 139
+    "total": 307
   },
   "blocks": [
     {
@@ -712,7 +712,7 @@
             {
               "id": "J046",
               "time": "1931年11月",
-              "title": "中华苏维埃共和国临时中央政府成立",
+              "title": "中华苏维埃第一次全国代表大会召开，中华苏维埃共和国临时中央政府成立",
               "precision": "month",
               "start": [
                 1931,
@@ -1330,7 +1330,7 @@
             {
               "id": "X004",
               "time": "1950年10月",
-              "title": "中国人民志愿军赴朝作战",
+              "title": "中国人民志愿军赴朝作战，抗美援朝战争开始",
               "precision": "month",
               "start": [
                 1950,
@@ -1419,7 +1419,7 @@
             {
               "id": "X010",
               "time": "1955年4月",
-              "title": "中国参加万隆会议",
+              "title": "周恩来率团参加万隆会议",
               "precision": "month",
               "start": [
                 1955,
@@ -1555,7 +1555,7 @@
             {
               "id": "X019",
               "time": "1972年",
-              "title": "中美关系开始走向正常化，中日正式建交",
+              "title": "中美《联合公报》发表，中美关系开始走向正常化；中日正式建交",
               "precision": "year",
               "start": [
                 1972
@@ -1788,6 +1788,526 @@
               "mark": "★",
               "importance": "high",
               "importanceCN": "高"
+            },
+            {
+              "id": "X035",
+              "time": "1967年",
+              "title": "中国第一颗氢弹爆炸成功",
+              "precision": "year",
+              "start": [
+                1967
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X036",
+              "time": "2002年",
+              "title": "中国共产党第十六次全国代表大会召开",
+              "precision": "year",
+              "start": [
+                2002
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X037",
+              "time": "2007年",
+              "title": "中国共产党第十七次全国代表大会召开",
+              "precision": "year",
+              "start": [
+                2007
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X038",
+              "time": "2008年",
+              "title": "中国成功举办第29届夏季奥运会",
+              "precision": "year",
+              "start": [
+                2008
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X039",
+              "time": "2012年",
+              "title": "中国共产党第十八次全国代表大会召开",
+              "precision": "year",
+              "start": [
+                2012
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X040",
+              "time": "2016年",
+              "title": "二十国集团领导人杭州峰会",
+              "precision": "year",
+              "start": [
+                2016
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "X041",
+              "time": "2017年",
+              "title": "中国共产党第十九次全国代表大会召开",
+              "precision": "year",
+              "start": [
+                2017
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ancient",
+      "name": "中国古代史大事",
+      "groups": [
+        {
+          "id": "ancient",
+          "name": "中国古代史大事",
+          "items": [
+            {
+              "id": "A001",
+              "time": "距今约170万年",
+              "title": "元谋人",
+              "precision": "approx",
+              "start": [
+                -1700000
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A002",
+              "time": "距今约70万—20万年",
+              "title": "北京人",
+              "precision": "range",
+              "start": [
+                -700000
+              ],
+              "end": [
+                -200000
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A003",
+              "time": "距今约1万年",
+              "title": "进入新石器时代；原始农业产生",
+              "precision": "approx",
+              "start": [
+                -10000
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A004",
+              "time": "约公元前2070—约公元前1600年",
+              "title": "夏朝时期",
+              "precision": "approx",
+              "start": [
+                -2070
+              ],
+              "end": [
+                -1600
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A005",
+              "time": "约公元前1600—公元前1046年",
+              "title": "商朝时期",
+              "precision": "approx",
+              "start": [
+                -1600
+              ],
+              "end": [
+                -1046
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A006",
+              "time": "公元前1046—公元前771年",
+              "title": "西周时期",
+              "precision": "range",
+              "start": [
+                -1046
+              ],
+              "end": [
+                -771
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A007",
+              "time": "公元前770—公元前221年",
+              "title": "春秋战国时期",
+              "precision": "range",
+              "start": [
+                -770
+              ],
+              "end": [
+                -221
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A008",
+              "time": "公元前356年",
+              "title": "商鞅变法开始",
+              "precision": "year",
+              "start": [
+                -356
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A009",
+              "time": "公元前221年",
+              "title": "秦朝建立",
+              "precision": "year",
+              "start": [
+                -221
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A010",
+              "time": "公元前202年",
+              "title": "西汉建立",
+              "precision": "year",
+              "start": [
+                -202
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A011",
+              "time": "25年",
+              "title": "东汉建立",
+              "precision": "year",
+              "start": [
+                25
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A012",
+              "time": "420年",
+              "title": "南朝宋建立，南朝开始",
+              "precision": "year",
+              "start": [
+                420
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A013",
+              "time": "581年",
+              "title": "隋朝建立",
+              "precision": "year",
+              "start": [
+                581
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A014",
+              "time": "618年",
+              "title": "唐朝建立",
+              "precision": "year",
+              "start": [
+                618
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A015",
+              "time": "627—649年",
+              "title": "“贞观之治”",
+              "precision": "range",
+              "start": [
+                627
+              ],
+              "end": [
+                649
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A016",
+              "time": "713—741年",
+              "title": "“开元盛世”",
+              "precision": "range",
+              "start": [
+                713
+              ],
+              "end": [
+                741
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A017",
+              "time": "755—763年",
+              "title": "安史之乱",
+              "precision": "range",
+              "start": [
+                755
+              ],
+              "end": [
+                763
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A018",
+              "time": "960年",
+              "title": "北宋建立",
+              "precision": "year",
+              "start": [
+                960
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A019",
+              "time": "1115年",
+              "title": "金朝建立",
+              "precision": "year",
+              "start": [
+                1115
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A020",
+              "time": "1271年",
+              "title": "元朝建立",
+              "precision": "year",
+              "start": [
+                1271
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A021",
+              "time": "1368年",
+              "title": "明朝建立",
+              "precision": "year",
+              "start": [
+                1368
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A022",
+              "time": "1405—1433年",
+              "title": "郑和七次下西洋",
+              "precision": "range",
+              "start": [
+                1405
+              ],
+              "end": [
+                1433
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A023",
+              "time": "1636年",
+              "title": "皇太极在盛京称帝，改国号为大清",
+              "precision": "year",
+              "start": [
+                1636
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A024",
+              "time": "1644年",
+              "title": "李自成建立大顺政权，攻占北京，明朝灭亡；清军入关，建立全国性政权",
+              "precision": "year",
+              "start": [
+                1644
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A025",
+              "time": "1662年",
+              "title": "郑成功收复台湾",
+              "precision": "year",
+              "start": [
+                1662
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A026",
+              "time": "1684年",
+              "title": "清朝设置台湾府，隶属福建省",
+              "precision": "year",
+              "start": [
+                1684
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A027",
+              "time": "1689年",
+              "title": "中俄《尼布楚条约》签订",
+              "precision": "year",
+              "start": [
+                1689
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "A028",
+              "time": "1727年",
+              "title": "清朝开始派遣驻藏大臣",
+              "precision": "year",
+              "start": [
+                1727
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
             }
           ]
         }
@@ -2185,6 +2705,1989 @@
               "mark": "",
               "importance": "low",
               "importanceCN": "低"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "name": "世界史大事年表",
+      "groups": [
+        {
+          "id": "world",
+          "name": "世界史大事年表",
+          "items": [
+            {
+              "id": "W001",
+              "time": "距今约1万年",
+              "title": "原始农业产生",
+              "precision": "approx",
+              "start": [
+                -10000
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W002",
+              "time": "约公元前3100年",
+              "title": "埃及初步实现统一",
+              "precision": "approx",
+              "start": [
+                -3100
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W003",
+              "time": "约公元前2900年",
+              "title": "苏美尔地区产生一系列城市国家",
+              "precision": "approx",
+              "start": [
+                -2900
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W004",
+              "time": "约公元前18世纪",
+              "title": "古巴比伦王国基本统一两河流域",
+              "precision": "century",
+              "start": [
+                -1800
+              ],
+              "end": [
+                -1701
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W005",
+              "time": "公元前8世纪",
+              "title": "希腊城邦开始兴起",
+              "precision": "century",
+              "start": [
+                -800
+              ],
+              "end": [
+                -701
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W006",
+              "time": "公元前6世纪",
+              "title": "恒河流域产生一系列国家",
+              "precision": "century",
+              "start": [
+                -600
+              ],
+              "end": [
+                -501
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W007",
+              "time": "公元前6世纪",
+              "title": "波斯帝国兴起于伊朗高原",
+              "precision": "century",
+              "start": [
+                -600
+              ],
+              "end": [
+                -501
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W008",
+              "time": "公元前4世纪晚期",
+              "title": "亚历山大入侵波斯帝国，后灭亡波斯，建立亚历山大帝国",
+              "precision": "century",
+              "start": [
+                -400
+              ],
+              "end": [
+                -301
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W009",
+              "time": "公元前1世纪末",
+              "title": "罗马统一地中海地区，建立帝国",
+              "precision": "century",
+              "start": [
+                -100
+              ],
+              "end": [
+                -1
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W010",
+              "time": "1—2世纪",
+              "title": "罗马帝国空前繁荣",
+              "precision": "century-range",
+              "start": [
+                100
+              ],
+              "end": [
+                200
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W011",
+              "time": "4世纪初",
+              "title": "笈多帝国在恒河中游兴起",
+              "precision": "century",
+              "start": [
+                300
+              ],
+              "end": [
+                400
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W012",
+              "time": "4世纪",
+              "title": "阿克苏姆王国进入鼎盛时期",
+              "precision": "century",
+              "start": [
+                300
+              ],
+              "end": [
+                400
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W013",
+              "time": "5世纪后期",
+              "title": "西罗马帝国灭亡",
+              "precision": "century",
+              "start": [
+                400
+              ],
+              "end": [
+                500
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W014",
+              "time": "5世纪后期",
+              "title": "西欧开始进入封建社会",
+              "precision": "century",
+              "start": [
+                400
+              ],
+              "end": [
+                500
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W015",
+              "time": "6世纪",
+              "title": "《罗马民法大全》编订并颁布",
+              "precision": "century",
+              "start": [
+                500
+              ],
+              "end": [
+                600
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W016",
+              "time": "7世纪初",
+              "title": "伊斯兰教创立",
+              "precision": "century",
+              "start": [
+                600
+              ],
+              "end": [
+                700
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W017",
+              "time": "7世纪末",
+              "title": "新罗初步统一朝鲜半岛，仿照中国建立中央集权国家",
+              "precision": "century",
+              "start": [
+                600
+              ],
+              "end": [
+                700
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W018",
+              "time": "646年",
+              "title": "日本开始“大化改新”",
+              "precision": "year",
+              "start": [
+                646
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W019",
+              "time": "8世纪中期",
+              "title": "阿拉伯人建立地跨亚非欧三洲的大帝国",
+              "precision": "century",
+              "start": [
+                700
+              ],
+              "end": [
+                800
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W020",
+              "time": "10世纪初",
+              "title": "高丽王朝建立",
+              "precision": "century",
+              "start": [
+                900
+              ],
+              "end": [
+                1000
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W021",
+              "time": "10—11世纪",
+              "title": "西欧城市兴起",
+              "precision": "century-range",
+              "start": [
+                1000
+              ],
+              "end": [
+                1100
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W022",
+              "time": "10—15世纪",
+              "title": "东非沿海地区产生一系列国家",
+              "precision": "century-range",
+              "start": [
+                1000
+              ],
+              "end": [
+                1500
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W023",
+              "time": "12世纪末",
+              "title": "日本建立镰仓幕府",
+              "precision": "century",
+              "start": [
+                1100
+              ],
+              "end": [
+                1200
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W024",
+              "time": "13世纪初",
+              "title": "突厥人在印度建立德里苏丹国",
+              "precision": "century",
+              "start": [
+                1200
+              ],
+              "end": [
+                1300
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W025",
+              "time": "14—15世纪",
+              "title": "津巴布韦进入鼎盛时期",
+              "precision": "century-range",
+              "start": [
+                1400
+              ],
+              "end": [
+                1500
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W026",
+              "time": "14世纪到17世纪初",
+              "title": "文艺复兴",
+              "precision": "century-range",
+              "start": [
+                1400
+              ],
+              "end": [
+                1600
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W027",
+              "time": "15世纪中期",
+              "title": "玛雅文明衰落",
+              "precision": "century",
+              "start": [
+                1400
+              ],
+              "end": [
+                1500
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W028",
+              "time": "15世纪末",
+              "title": "伊比利亚半岛形成西班牙和葡萄牙两个国家",
+              "precision": "century",
+              "start": [
+                1400
+              ],
+              "end": [
+                1500
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W029",
+              "time": "15世纪末—16世纪初",
+              "title": "新航路开辟，全球联系初步建立",
+              "precision": "century-range",
+              "start": [
+                1400
+              ],
+              "end": [
+                1500
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W030",
+              "time": "15世纪末—16世纪初",
+              "title": "西班牙和葡萄牙很快走上殖民扩张的道路",
+              "precision": "century-range",
+              "start": [
+                1400
+              ],
+              "end": [
+                1500
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W031",
+              "time": "1453年",
+              "title": "拜占庭帝国灭亡",
+              "precision": "year",
+              "start": [
+                1453
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W032",
+              "time": "1487年",
+              "title": "迪亚士到达好望角",
+              "precision": "year",
+              "start": [
+                1487
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低",
+              "note": "原图第 148 页右侧页边红笔手写批注「1487 迪亚士」，原表未列此条；史实为 1487—1488 年迪亚士到达非洲南端好望角"
+            },
+            {
+              "id": "W033",
+              "time": "1492年",
+              "title": "哥伦布到达美洲",
+              "precision": "year",
+              "start": [
+                1492
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W034",
+              "time": "1497—1498年",
+              "title": "达·伽马绕过好望角到达印度",
+              "precision": "range",
+              "start": [
+                1497
+              ],
+              "end": [
+                1498
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W035",
+              "time": "16世纪初",
+              "title": "阿兹特克人国家进入鼎盛时期",
+              "precision": "century",
+              "start": [
+                1500
+              ],
+              "end": [
+                1600
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W036",
+              "time": "16世纪",
+              "title": "桑海达到鼎盛时期",
+              "precision": "century",
+              "start": [
+                1500
+              ],
+              "end": [
+                1600
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W037",
+              "time": "16世纪",
+              "title": "奥斯曼人建立地跨亚非欧三洲的大帝国",
+              "precision": "century",
+              "start": [
+                1500
+              ],
+              "end": [
+                1600
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W038",
+              "time": "16—17世纪",
+              "title": "近代科学革命",
+              "precision": "century-range",
+              "start": [
+                1500
+              ],
+              "end": [
+                1700
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W039",
+              "time": "1517年",
+              "title": "马丁·路德发布《九十五条论纲》，德意志宗教改革开始",
+              "precision": "year",
+              "start": [
+                1517
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W040",
+              "time": "1522年",
+              "title": "麦哲伦船队完成第一次环球航行",
+              "precision": "year",
+              "start": [
+                1522
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W041",
+              "time": "1547年",
+              "title": "伊凡四世正式加冕为沙皇",
+              "precision": "year",
+              "start": [
+                1547
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W042",
+              "time": "17—18世纪",
+              "title": "启蒙运动",
+              "precision": "century-range",
+              "start": [
+                1600
+              ],
+              "end": [
+                1800
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W043",
+              "time": "1640年",
+              "title": "英国资产阶级革命爆发",
+              "precision": "year",
+              "start": [
+                1640
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W044",
+              "time": "1644年",
+              "title": "马斯顿荒原战役，英国议会军战胜王党军队",
+              "precision": "year",
+              "start": [
+                1644
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W045",
+              "time": "1688年",
+              "title": "英国“光荣革命”",
+              "precision": "year",
+              "start": [
+                1688
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W046",
+              "time": "1689年",
+              "title": "英国议会通过《权利法案》",
+              "precision": "year",
+              "start": [
+                1689
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W047",
+              "time": "18世纪中期到19世纪中期",
+              "title": "第一次工业革命",
+              "precision": "century-range",
+              "start": [
+                1750
+              ],
+              "end": [
+                1850
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W048",
+              "time": "1775年",
+              "title": "来克星顿枪声，美国独立战争开始",
+              "precision": "year",
+              "start": [
+                1775
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W049",
+              "time": "1776年",
+              "title": "北美大陆会议发表《独立宣言》",
+              "precision": "year",
+              "start": [
+                1776
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W050",
+              "time": "1787年",
+              "title": "美国制定宪法",
+              "precision": "year",
+              "start": [
+                1787
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W051",
+              "time": "1789年",
+              "title": "法国大革命爆发",
+              "precision": "year",
+              "start": [
+                1789
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W052",
+              "time": "19世纪上半期",
+              "title": "欧洲工人运动兴起",
+              "precision": "century-range",
+              "start": [
+                1800
+              ],
+              "end": [
+                1850
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W053",
+              "time": "1804年",
+              "title": "海地独立",
+              "precision": "year",
+              "start": [
+                1804
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W054",
+              "time": "1848年",
+              "title": "《共产党宣言》发表",
+              "precision": "year",
+              "start": [
+                1848
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W055",
+              "time": "19世纪中后期到20世纪初",
+              "title": "第二次工业革命",
+              "precision": "century-range",
+              "start": [
+                1850
+              ],
+              "end": [
+                1910
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W056",
+              "time": "1861年",
+              "title": "俄国农奴制改革",
+              "precision": "year",
+              "start": [
+                1861
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W057",
+              "time": "1861—1865年",
+              "title": "美国内战",
+              "precision": "range",
+              "start": [
+                1861
+              ],
+              "end": [
+                1865
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W058",
+              "time": "1864年",
+              "title": "国际工人协会成立",
+              "precision": "year",
+              "start": [
+                1864
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W059",
+              "time": "1864—1871年",
+              "title": "普鲁士通过战争统一除奥地利以外的德意志，建立德意志帝国",
+              "precision": "range",
+              "start": [
+                1864
+              ],
+              "end": [
+                1871
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W060",
+              "time": "1867年",
+              "title": "《资本论》第一卷问世",
+              "precision": "year",
+              "start": [
+                1867
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W061",
+              "time": "1868年",
+              "title": "日本开始明治维新",
+              "precision": "year",
+              "start": [
+                1868
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W062",
+              "time": "1870年",
+              "title": "意大利统一",
+              "precision": "year",
+              "start": [
+                1870
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W063",
+              "time": "1871年",
+              "title": "巴黎公社建立",
+              "precision": "year",
+              "start": [
+                1871
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W064",
+              "time": "1881年",
+              "title": "苏丹爆发大起义",
+              "precision": "year",
+              "start": [
+                1881
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W065",
+              "time": "1882年",
+              "title": "埃及抗英战争",
+              "precision": "year",
+              "start": [
+                1882
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W066",
+              "time": "1889年",
+              "title": "巴西建立共和国",
+              "precision": "year",
+              "start": [
+                1889
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W067",
+              "time": "19世纪末20世纪初",
+              "title": "资本主义世界经济体系最终形成",
+              "precision": "century-range",
+              "start": [
+                1890
+              ],
+              "end": [
+                1910
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W068",
+              "time": "19世纪末20世纪初",
+              "title": "资本主义世界殖民体系形成",
+              "precision": "century-range",
+              "start": [
+                1890
+              ],
+              "end": [
+                1910
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W069",
+              "time": "19世纪末20世纪初",
+              "title": "主要资本主义国家发展到帝国主义阶段",
+              "precision": "century-range",
+              "start": [
+                1890
+              ],
+              "end": [
+                1910
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W070",
+              "time": "19世纪末20世纪初",
+              "title": "欧洲逐步形成两大军事集团",
+              "precision": "century-range",
+              "start": [
+                1890
+              ],
+              "end": [
+                1910
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W071",
+              "time": "1898年",
+              "title": "美西战争爆发",
+              "precision": "year",
+              "start": [
+                1898
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W072",
+              "time": "1905年",
+              "title": "伊朗爆发立宪革命",
+              "precision": "year",
+              "start": [
+                1905
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W073",
+              "time": "1910年",
+              "title": "墨西哥爆发资产阶级革命",
+              "precision": "year",
+              "start": [
+                1910
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W074",
+              "time": "1914年",
+              "title": "斐迪南大公遇刺",
+              "precision": "year",
+              "start": [
+                1914
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高",
+              "note": "原图红★配大括号，将本行三项（斐迪南大公遇刺；第一次世界大战爆发；马恩河战役）整体标注"
+            },
+            {
+              "id": "W075",
+              "time": "1914年",
+              "title": "第一次世界大战爆发",
+              "precision": "year",
+              "start": [
+                1914
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高",
+              "note": "原图红★配大括号，将本行三项（斐迪南大公遇刺；第一次世界大战爆发；马恩河战役）整体标注"
+            },
+            {
+              "id": "W076",
+              "time": "1914年",
+              "title": "马恩河战役",
+              "precision": "year",
+              "start": [
+                1914
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高",
+              "note": "原图红★配大括号，将本行三项（斐迪南大公遇刺；第一次世界大战爆发；马恩河战役）整体标注"
+            },
+            {
+              "id": "W077",
+              "time": "1917年",
+              "title": "墨西哥颁布资产阶级宪法",
+              "precision": "year",
+              "start": [
+                1917
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W078",
+              "time": "1917年",
+              "title": "俄国二月革命和十月革命",
+              "precision": "year",
+              "start": [
+                1917
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W079",
+              "time": "1917年",
+              "title": "美国和中国参加协约国一方作战",
+              "precision": "year",
+              "start": [
+                1917
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W080",
+              "time": "1918年",
+              "title": "第一次世界大战结束",
+              "precision": "year",
+              "start": [
+                1918
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W081",
+              "time": "1919年",
+              "title": "巴黎和会召开",
+              "precision": "year",
+              "start": [
+                1919
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W082",
+              "time": "1920—1940年",
+              "title": "印尼爆发反对荷兰的民族起义",
+              "precision": "range",
+              "start": [
+                1920
+              ],
+              "end": [
+                1940
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W083",
+              "time": "1920—1940年",
+              "title": "印度进行非暴力不合作运动",
+              "precision": "range",
+              "start": [
+                1920
+              ],
+              "end": [
+                1940
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W084",
+              "time": "1920—1940年",
+              "title": "拉丁美洲进入民族民主革命与改革时期",
+              "precision": "range",
+              "start": [
+                1920
+              ],
+              "end": [
+                1940
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W085",
+              "time": "1921年",
+              "title": "苏俄开始实行新经济政策",
+              "precision": "year",
+              "start": [
+                1921
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W086",
+              "time": "1921年",
+              "title": "日本军部法西斯运动开始",
+              "precision": "year",
+              "start": [
+                1921
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W087",
+              "time": "1921—1922年",
+              "title": "华盛顿会议召开",
+              "precision": "range",
+              "start": [
+                1921
+              ],
+              "end": [
+                1922
+              ],
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W088",
+              "time": "1922年",
+              "title": "墨索里尼建立法西斯政权",
+              "precision": "year",
+              "start": [
+                1922
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W089",
+              "time": "1922年",
+              "title": "苏联建立",
+              "precision": "year",
+              "start": [
+                1922
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W090",
+              "time": "1922—1923年",
+              "title": "埃及宣布为独立的君主立宪国家，并颁布第一部宪法",
+              "precision": "range",
+              "start": [
+                1922
+              ],
+              "end": [
+                1923
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W091",
+              "time": "1924年",
+              "title": "列宁逝世",
+              "precision": "year",
+              "start": [
+                1924
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W092",
+              "time": "1929年",
+              "title": "经济大危机爆发",
+              "precision": "year",
+              "start": [
+                1929
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W093",
+              "time": "1931年",
+              "title": "日本发动九一八事变",
+              "precision": "year",
+              "start": [
+                1931
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W094",
+              "time": "1933年",
+              "title": "希特勒在德国上台",
+              "precision": "year",
+              "start": [
+                1933
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W095",
+              "time": "1933年",
+              "title": "罗斯福就任美国总统",
+              "precision": "year",
+              "start": [
+                1933
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W096",
+              "time": "1935—1941年",
+              "title": "意大利侵略埃塞俄比亚",
+              "precision": "range",
+              "start": [
+                1935
+              ],
+              "end": [
+                1941
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W097",
+              "time": "1937年",
+              "title": "第二次世界大战在亚洲爆发",
+              "precision": "year",
+              "start": [
+                1937
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W098",
+              "time": "1938年",
+              "title": "德国吞并奥地利",
+              "precision": "year",
+              "start": [
+                1938
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W099",
+              "time": "1939年",
+              "title": "第二次世界大战全面爆发",
+              "precision": "year",
+              "start": [
+                1939
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W100",
+              "time": "1939年",
+              "title": "德国闪击波兰",
+              "precision": "year",
+              "start": [
+                1939
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低",
+              "note": "原图第 152 页右侧页边红笔手写批注「闪击波兰」，原表 1939 年外国栏为「第二次世界大战全面爆发」"
+            },
+            {
+              "id": "W101",
+              "time": "1941年",
+              "title": "太平洋战争爆发，第二次世界大战发展到全球阶段",
+              "precision": "year",
+              "start": [
+                1941
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W102",
+              "time": "1941年",
+              "title": "日本偷袭珍珠港",
+              "precision": "year",
+              "start": [
+                1941
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低",
+              "note": "原图第 152 页手写批注「偷袭珍珠港」，原表 1941 年外国栏为「太平洋战争爆发，第二次世界大战发展到全球阶段」"
+            },
+            {
+              "id": "W103",
+              "time": "1945年",
+              "title": "第二次世界大战结束",
+              "precision": "year",
+              "start": [
+                1945
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高",
+              "note": "原图红★配大括号，将本行两项（第二次世界大战结束；联合国成立）整体标注"
+            },
+            {
+              "id": "W104",
+              "time": "1945年",
+              "title": "联合国成立",
+              "precision": "year",
+              "start": [
+                1945
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高",
+              "note": "原图红★配大括号，将本行两项（第二次世界大战结束；联合国成立）整体标注"
+            },
+            {
+              "id": "W105",
+              "time": "1947年",
+              "title": "印度独立",
+              "precision": "year",
+              "start": [
+                1947
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W106",
+              "time": "1947年",
+              "title": "杜鲁门主义出台",
+              "precision": "year",
+              "start": [
+                1947
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W107",
+              "time": "1948年",
+              "title": "第一次柏林危机爆发",
+              "precision": "year",
+              "start": [
+                1948
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W108",
+              "time": "1949年",
+              "title": "北约成立",
+              "precision": "year",
+              "start": [
+                1949
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W109",
+              "time": "20世纪50—60年代",
+              "title": "美国黑人民权运动",
+              "precision": "decade-range",
+              "start": [
+                1950
+              ],
+              "end": [
+                1960
+              ],
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W110",
+              "time": "1955年",
+              "title": "万隆会议召开",
+              "precision": "year",
+              "start": [
+                1955
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W111",
+              "time": "1955年",
+              "title": "华约成立",
+              "precision": "year",
+              "start": [
+                1955
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W112",
+              "time": "1956年",
+              "title": "埃及收回苏伊士运河主权",
+              "precision": "year",
+              "start": [
+                1956
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W113",
+              "time": "1956年",
+              "title": "苏共二十大",
+              "precision": "year",
+              "start": [
+                1956
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W114",
+              "time": "1957年",
+              "title": "苏联成功发射第一颗人造地球卫星",
+              "precision": "year",
+              "start": [
+                1957
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W115",
+              "time": "1960年",
+              "title": "17个非洲国家独立，“非洲年”",
+              "precision": "year",
+              "start": [
+                1960
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W116",
+              "time": "1961年",
+              "title": "古巴宣布为社会主义国家",
+              "precision": "year",
+              "start": [
+                1961
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W117",
+              "time": "1962年",
+              "title": "阿尔及利亚独立",
+              "precision": "year",
+              "start": [
+                1962
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W118",
+              "time": "1962年",
+              "title": "古巴导弹危机",
+              "precision": "year",
+              "start": [
+                1962
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W119",
+              "time": "1979年",
+              "title": "苏联入侵阿富汗",
+              "precision": "year",
+              "start": [
+                1979
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W120",
+              "time": "1985年",
+              "title": "戈尔巴乔夫开始改革",
+              "precision": "year",
+              "start": [
+                1985
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
+            },
+            {
+              "id": "W121",
+              "time": "1989—1992年",
+              "title": "东欧国家的社会政治经济制度急剧变化",
+              "precision": "range",
+              "start": [
+                1989
+              ],
+              "end": [
+                1992
+              ],
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W122",
+              "time": "1991年12月26日",
+              "title": "苏联解体",
+              "precision": "day",
+              "start": [
+                1991,
+                12,
+                26
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W123",
+              "time": "1992年",
+              "title": "南非黑人获得公民权",
+              "precision": "year",
+              "start": [
+                1992
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W124",
+              "time": "1993年",
+              "title": "欧洲联盟（欧盟）成立",
+              "precision": "year",
+              "start": [
+                1993
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中",
+              "note": "原图第 155 页右侧页边红笔手写批注「✓ 1993 欧盟成立」，原表未列此条"
+            },
+            {
+              "id": "W125",
+              "time": "1995年",
+              "title": "世界贸易组织正式成立",
+              "precision": "year",
+              "start": [
+                1995
+              ],
+              "end": null,
+              "level": "star",
+              "mark": "★",
+              "importance": "high",
+              "importanceCN": "高"
+            },
+            {
+              "id": "W126",
+              "time": "1997年",
+              "title": "亚洲金融危机",
+              "precision": "year",
+              "start": [
+                1997
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W127",
+              "time": "1999年",
+              "title": "二十国集团成立",
+              "precision": "year",
+              "start": [
+                1999
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W128",
+              "time": "1999年",
+              "title": "巴拿马收回运河区的全部主权",
+              "precision": "year",
+              "start": [
+                1999
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W129",
+              "time": "2001年",
+              "title": "“9·11”事件",
+              "precision": "year",
+              "start": [
+                2001
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W130",
+              "time": "2001年",
+              "title": "美国发动阿富汗战争",
+              "precision": "year",
+              "start": [
+                2001
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W131",
+              "time": "2003年",
+              "title": "美国发动伊拉克战争",
+              "precision": "year",
+              "start": [
+                2003
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W132",
+              "time": "2011年",
+              "title": "叙利亚爆发内战",
+              "precision": "year",
+              "start": [
+                2011
+              ],
+              "end": null,
+              "level": "none",
+              "mark": "",
+              "importance": "low",
+              "importanceCN": "低"
+            },
+            {
+              "id": "W133",
+              "time": "2016年",
+              "title": "英国脱欧公投",
+              "precision": "year",
+              "start": [
+                2016
+              ],
+              "end": null,
+              "level": "check",
+              "mark": "✓",
+              "importance": "medium",
+              "importanceCN": "中"
             }
           ]
         }
